@@ -24,3 +24,15 @@
 - **Contexto:** A home e os serviços são documentos distintos no Vite.
 - **Decisão:** Habilitar View Transitions entre documentos. O script de entrada monta o React antes da captura do destino.
 - **Consequências:** Links e histórico continuam nativos. A animação depende do suporte do navegador e da preferência de movimento.
+
+## ADR-005: Pré-renderização Estática (SSG) de 36 Rotas e GEO (`llms.txt` + IndexNow)
+- **Status:** Aceito
+- **Contexto:** O site anterior entregava apenas 4 URLs com `<div id="root"></div>` vazio no HTML inicial (CSR puro), dificultando indexação rápida e deixando o conteúdo invisível para bots de busca por IA (`OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`) e Bing.
+- **Decisão:** Implementar entrada universal (`src/entries/universal.jsx`) + renderização SSR no build (`src/entries/ssr-render.jsx` + `scripts/build-ssg.mjs`) a partir de um manifesto único (`src/seo/routesManifest.js`), pré-renderizando 36 URLs (20 PT + 16 EN) + `404.html`, `sitemap.xml` com `xhtml:link hreflang`, `llms.txt`, `llms-full.txt` e IndexNow (`vitrineweb-indexnow-2026`).
+- **Consequências:** Zero dependência de frameworks pagos ou servidores SSR contínuos (custo R$ 0 na Vercel Hobby); todo conteúdo textual, Schema.org e `hreflang` chega pronto no primeiro byte HTML e hidrata com `hydrateRoot`.
+
+## ADR-006: Expansão Internacional em `/en/` e Stack Gratuita de Conversão/Analytics
+- **Status:** Aceito
+- **Contexto:** A expansão internacional (EUA, Canadá, Reino Unido e Europa) precisa operar com orçamento R$ 0,00 sem diluir a autoridade do domínio recém-indexado `agenciavitrineweb.com.br` e atendendo ao comportamento B2B internacional (formulário + call + e-mail corporativo em vez de apenas WhatsApp).
+- **Decisão:** Usar subdiretório `/en/` com `hreflang` recíproco (`pt-BR`, `pt`, `en`, `x-default`), criar Serverless Function `api/lead.js` com filtro de orçamento USD e destino `danielbgomes11@gmail.com` (Resend Free + fallback mailto/WhatsApp), substituir ferramentas pagas de analytics (ex.: Adspirer Pro) por Vercel Web Analytics Free + GA4 Data API gratuita via `google-credentials.json` + `scripts/seo-sync.mjs`, e restringir backlinks de rodapé exclusivamente aos domínios próprios autorizados (`jrmoveissobmedida.com.br` e `thaissasimitan.com.br`, excluindo PaceX).
+- **Consequências:** Funil de conversão adaptado por geografia com custo operacional R$ 0,00 e telemetria auditável via CLI.
