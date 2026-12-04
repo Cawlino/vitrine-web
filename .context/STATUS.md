@@ -13,8 +13,8 @@
 ## Em andamento · Painéis Gratuitos Off-Site & Medição
 
 - **Próxima ação (painéis web gratuitos — pausando nos logins):**
-  1. Ativar Web Analytics & Speed Insights no dashboard Vercel (`portfolio-prototype`).
-  2. Criar propriedade GA4 + habilitar GA4 Data API gratuita no GCP (`22741400173`) + permissão Viewer ao Service Account (`google-credentials.json`) + `VITE_GA4_ID` na Vercel.
+  1. ~~Ativar Web Analytics & Speed Insights no dashboard Vercel (`portfolio-prototype`).~~ **Concluído em 04/12 (`webAnalytics: true`).**
+  2. ~~Criar propriedade GA4 (`G-QMFT1BT6WC`, Property `567391074`) e configurar `VITE_GA4_ID` na Vercel.~~ **Falta apenas:** adicionar `vitrine-seo-bot@resolute-radar-471913-u1.iam.gserviceaccount.com` como Leitor no GA4 e ativar `analyticsdata.googleapis.com` no GCP (`resolute-radar-471913-u1`).
   3. Configurar ImprovMX Free + Resend Free (`contact@agenciavitrineweb.com.br` → `danielbgomes11@gmail.com`) via MX/SPF/DKIM no Registro.br + `RESEND_API_KEY` na Vercel.
   4. Criar agenda gratuita no Cal.com/Google (`VITE_BOOKING_URL`), importar GSC no Bing Webmaster Tools, finalizar rascunho no ChatGPT Business Hub, Google Perfil da Empresa (área de cobertura) e LinkedIn/Clutch.
 - **Marco de acompanhamento SEO:** consolidar comparação de 28 dias (`19/10–15/11` vs. `17/11–14/12`) a partir de `16/12/2026` via `npm run seo:sync`.

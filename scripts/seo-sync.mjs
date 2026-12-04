@@ -30,7 +30,7 @@ async function pingIndexNow(urlList) {
 }
 
 async function queryGa4IfConfigured(auth) {
-  const propertyId = process.env.GA4_PROPERTY_ID;
+  const propertyId = process.env.GA4_PROPERTY_ID || '567391074';
   if (!propertyId) {
     console.log('\nℹ️ GA4_PROPERTY_ID não definido no ambiente — pulando leitura da API do GA4.');
     return;
