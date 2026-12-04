@@ -10,7 +10,8 @@
     "preview": "vite preview",
     "seo:gsc": "node scripts/gsc-manager.js",
     "seo:verify": "node scripts/verify-seo-build.mjs",
-    "seo:sync": "node scripts/seo-sync.mjs"
+    "seo:sync": "node scripts/seo-sync.mjs",
+    "report:daily": "node scripts/daily-report.mjs"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.8",
@@ -19,6 +20,7 @@
     "@studio-freight/lenis": "^1.0.42",
     "@tailwindcss/vite": "^4.3.3",
     "@vercel/analytics": "^2.0.1",
+    "@vercel/schedules": "^0.0.3",
     "@vercel/speed-insights": "^2.1.1",
     "clsx": "^2.1.1",
     "gsap": "^3.15.0",

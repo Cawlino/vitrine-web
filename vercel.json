@@ -36,5 +36,22 @@
   "rewrites": [
     { "source": "/google1ff0d6f22124c931", "destination": "/google1ff0d6f22124c931.html" },
     { "source": "/google1ff0d6f22124c931.html", "destination": "/google1ff0d6f22124c931.html" }
-  ]
+  ],
+  "functions": {
+    "api/schedules/daily-report.js": {
+      "maxDuration": 60,
+      "experimentalTriggers": [
+        {
+          "type": "schedule/v1beta"
+        }
+      ]
+    }
+  },
+  "schedules": {
+    "daily-performance-report": {
+      "schedule": "45 7 * * *",
+      "timezone": "America/Sao_Paulo",
+      "function": "api/schedules/daily-report"
+    }
+  }
 }
