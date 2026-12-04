@@ -40,6 +40,7 @@ function buildOrganizationNode(locale = 'pt') {
           { '@type': 'Country', name: 'Portugal' },
         ],
     sameAs: [
+      'https://www.linkedin.com/company/agencia-vitrine-web/',
       'https://www.linkedin.com/in/danielbarrionuevo/',
       'https://www.linkedin.com/in/natanael-figueredo-balbo/',
       'https://www.instagram.com/danielbarriogomes/',

@@ -80,7 +80,10 @@ export const Footer = ({ onNavigate, locale = 'pt', currentPath = '/' }) => {
                 LinkedIn
               </div>
               <div className="absolute right-0 bottom-full hidden group-hover:block pb-2 z-50">
-                <div className="flex flex-col bg-zinc-900/90 backdrop-blur-xl border border-white/10 shadow-2xl rounded-2xl overflow-hidden whitespace-nowrap min-w-[150px] text-left text-white">
+                <div className="flex flex-col bg-zinc-900/90 backdrop-blur-xl border border-white/10 shadow-2xl rounded-2xl overflow-hidden whitespace-nowrap min-w-[170px] text-left text-white">
+                  <a href="https://www.linkedin.com/company/agencia-vitrine-web/" target="_blank" rel="noopener noreferrer" className="px-6 py-4 hover:bg-white/10 transition-colors border-b border-white/5 font-bold" data-cursor="hover">
+                    Vitrine Web
+                  </a>
                   <a href="https://www.linkedin.com/in/danielbarrionuevo/" target="_blank" rel="noopener noreferrer" className="px-6 py-4 hover:bg-white/10 transition-colors border-b border-white/5" data-cursor="hover">
                     Daniel
                   </a>
