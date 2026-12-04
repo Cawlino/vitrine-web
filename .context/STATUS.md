@@ -12,9 +12,9 @@
 
 ## Em andamento · Painéis Gratuitos Off-Site & Medição
 
-- **Próxima ação (painéis web gratuitos — pausando nos logins):**
-  1. ~~Ativar Web Analytics & Speed Insights no dashboard Vercel (`portfolio-prototype`).~~ **Concluído em 04/12 (`webAnalytics: true`).**
-  2. ~~Criar propriedade GA4 (`G-QMFT1BT6WC`, Property `567391074`) e configurar `VITE_GA4_ID` na Vercel.~~ **Falta apenas:** adicionar `vitrine-seo-bot@resolute-radar-471913-u1.iam.gserviceaccount.com` como Leitor no GA4 e ativar `analyticsdata.googleapis.com` no GCP (`resolute-radar-471913-u1`).
-  3. Configurar ImprovMX Free + Resend Free (`contact@agenciavitrineweb.com.br` → `danielbgomes11@gmail.com`) via MX/SPF/DKIM no Registro.br + `RESEND_API_KEY` na Vercel.
-  4. Criar agenda gratuita no Cal.com/Google (`VITE_BOOKING_URL`), importar GSC no Bing Webmaster Tools, finalizar rascunho no ChatGPT Business Hub, Google Perfil da Empresa (área de cobertura) e LinkedIn/Clutch.
+- **Próxima ação (painéis web gratuitos restantes):**
+  1. ~~Vercel Web Analytics & Speed Insights (`portfolio-prototype`).~~ **Concluído em 04/12 (`webAnalytics: true`).**
+  2. ~~GA4 (`G-QMFT1BT6WC`, Property `567391074`, `VITE_GA4_ID` em produção + GA4 Data API ativada no GCP).~~ **Resta 1 clique no Chrome normal:** adicionar `vitrine-seo-bot@resolute-radar-471913-u1.iam.gserviceaccount.com` como Leitor em `analytics.google.com`.
+  3. ~~Bing Webmaster Tools (`msvalidate.01` publicado no deploy `dpl_3VhwNszRU5yHTrgdK6BZTtKeMKwW`, domínio verificado e `sitemap.xml` aceito com 0 erros + IndexNow HTTP 202).~~ **Concluído em 04/12.**
+  4. **Pendentes para próxima rodada no navegador:** ImprovMX Free + Resend Free (`contact@agenciavitrineweb.com.br` → `danielbgomes11@gmail.com` + `RESEND_API_KEY` na Vercel via DNS no Registro.br), Cal.com Free (`VITE_BOOKING_URL`), finalizar publicação no ChatGPT Business Hub, Google Perfil da Empresa (área de cobertura) e LinkedIn/Clutch.
 - **Marco de acompanhamento SEO:** consolidar comparação de 28 dias (`19/10–15/11` vs. `17/11–14/12`) a partir de `16/12/2026` via `npm run seo:sync`.
