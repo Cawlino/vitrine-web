@@ -3,7 +3,9 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { Code2, Flame, LayoutDashboard, Sparkles, ArrowRight } from 'lucide-react';
 
-gsap.registerPlugin(ScrollTrigger);
+if (typeof window !== 'undefined') {
+  gsap.registerPlugin(ScrollTrigger);
+}
 
 const services = [
   {
@@ -54,6 +56,8 @@ const services = [
   {
     icon: Sparkles,
     title: 'Inteligência Artificial & Inovação',
+    href: '/automacao-e-agentes-de-ia',
+    linkText: 'Automação e agentes de IA',
     subtitle: 'Automação Avançada & Experiências Digitais',
     description:
       'Integramos o poder da Inteligência Artificial em seus produtos digitais e processos internos. Desde agentes conversacionais inteligentes até automações de fluxos complexos para destacar sua empresa na liderança do mercado.',

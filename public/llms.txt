@@ -1,0 +1,41 @@
+# Vitrine Web
+
+> Founder-led nearshore software engineering studio based in Brazil (UTC-3), serving companies in Brazil, Portugal, the United States, Canada, the UK, and Europe. Founded by Daniel Barrionuevo and Natanael Balbo.
+
+## Core Positioning
+- **Brazil & Portugal (PT):** High-conversion company websites & landing pages, custom web applications, bespoke ERPs, and AI agents. Primary contact via WhatsApp (+55 44 8868-0905) or briefing form.
+- **US, Canada & Europe (EN):** Nearshore custom software engineering (React, TypeScript, Node.js, Python, PostgreSQL/Supabase, Firebase, Applied AI / RAG) with 6+ hours of daily US Eastern time-zone overlap and 100% client IP ownership. Contact: contact@agenciavitrineweb.com.br.
+
+## Services (English — Global)
+- [Global Home (English — Nearshore Brazil)](https://agenciavitrineweb.com.br/en): Senior nearshore custom software, ERP & AI studio aligned with US & EU time zones (UTC-3).
+- [Custom Web & SaaS Development](https://agenciavitrineweb.com.br/en/custom-web-development): React, TypeScript, Node.js, PostgreSQL platforms with 100% IP ownership.
+- [Custom ERP Software](https://agenciavitrineweb.com.br/en/custom-erp-software): Bespoke cloud ERP eliminating spreadsheets and per-seat SaaS licensing.
+- [Enterprise AI Agents & Automation](https://agenciavitrineweb.com.br/en/ai-agents-and-automation): Private RAG search, tool-calling agents, and workflow automation.
+- [High-Conversion Landing Pages](https://agenciavitrineweb.com.br/en/high-conversion-landing-pages): Statically pre-rendered 98–100 Lighthouse pages.
+
+## Serviços (Português — Brasil & Portugal)
+- [Home (Português - Brasil & Portugal)](https://agenciavitrineweb.com.br/): Sites para empresas, sistemas web sob medida, ERPs e agentes de IA.
+- [Criação de Sites e Landing Pages](https://agenciavitrineweb.com.br/criacao-de-landing-page): Páginas ultrarrápidas (<1,2s), SEO 100/100 e conversão via WhatsApp.
+- [Desenvolvimento de Sistemas Web Sob Medida](https://agenciavitrineweb.com.br/desenvolvimento-de-sistemas-web): SaaS, portais corporativos e APIs em React, Node.js e TypeScript.
+- [Sistema ERP Sob Medida](https://agenciavitrineweb.com.br/sistema-erp-sob-medida): Gestão empresarial sem taxa por usuário e migração de planilhas.
+- [Automação e Agentes de IA](https://agenciavitrineweb.com.br/automacao-e-agentes-de-ia): Agentes de IA integrados ao WhatsApp, RAG corporativo, CRM e ERP.
+- [Sites para Clínicas e Médicos](https://agenciavitrineweb.com.br/sites-para-clinicas-e-medicos): Conformidade CFM/CRP/CRO e SEO Local.
+- [Sites para Marcenarias e Arquitetura](https://agenciavitrineweb.com.br/sites-para-marcenarias-e-arquitetura): Galerias rápidas e simulador de orçamento.
+- [Sites para Advogados e Escritórios](https://agenciavitrineweb.com.br/sites-para-advogados-e-escritorios): Conformidade Provimento 205/2021 OAB.
+
+## Case Studies
+- [PaceX AI](https://agenciavitrineweb.com.br/en/case-studies/pacex-ai) / [PT](https://agenciavitrineweb.com.br/cases/pacex-ai): Predictive AI Personal Training Platform & Mobile App
+- [Thaíssa Simitan](https://agenciavitrineweb.com.br/en/case-studies/thaissa-simitan) / [PT](https://agenciavitrineweb.com.br/cases/thaissa-simitan): Editorial Healthcare Landing Page with 100/100 Technical SEO
+- [Júnior Móveis](https://agenciavitrineweb.com.br/en/case-studies/junior-moveis) / [PT](https://agenciavitrineweb.com.br/cases/junior-moveis): Interactive Quote-Simulator Landing Page for Custom Cabinetry
+- [Adventista Play](https://agenciavitrineweb.com.br/en/case-studies/adventista-play) / [PT](https://agenciavitrineweb.com.br/cases/adventista-play): Gamified EdTech SaaS Platform with XP, Streaks & Modular Lessons
+- [Dr. Cassiano](https://agenciavitrineweb.com.br/en/case-studies/dr-cassiano) / [PT](https://agenciavitrineweb.com.br/cases/dr-cassiano): High-Authority Dental & Orthodontics Conversion Landing Page
+- [Corporate ERP](https://agenciavitrineweb.com.br/en/case-studies/corporate-erp) / [PT](https://agenciavitrineweb.com.br/cases/gestao-corporativa): Custom Web ERP for Workforce, Departments & Role-Based Governance
+
+## Pricing & Engineering Guides
+- [Quanto Custa uma Landing Page Profissional em 2026/2027? Guia Real de Preços e ROI](https://agenciavitrineweb.com.br/blog/quanto-custa-uma-landing-page-profissional)
+- [Quanto Custa Desenvolver um Sistema Web Sob Medida? Guia de Escopo, Prazo e Arquitetura](https://agenciavitrineweb.com.br/blog/quanto-custa-um-sistema-web-sob-medida)
+- [Quando Trocar Planilhas de Excel por um Sistema ERP Sob Medida?](https://agenciavitrineweb.com.br/blog/quando-trocar-planilhas-por-um-erp-sob-medida)
+- [Como Usar Agentes de IA na Sua Empresa em 2026/2027 (Sem Hype, Com Retorno Real)](https://agenciavitrineweb.com.br/blog/como-usar-agentes-de-ia-na-sua-empresa)
+- [Custom Software Development Cost in 2026/2027: US Onshore vs. Brazil Nearshore Guide](https://agenciavitrineweb.com.br/en/insights/custom-software-development-cost-guide)
+- [Why US & European Companies Hire Nearshore Software Engineering Teams in Brazil](https://agenciavitrineweb.com.br/en/insights/why-hire-a-nearshore-software-team-in-brazil)
+- [Custom ERP vs. Off-the-Shelf SaaS: 3-Year Total Cost of Ownership (TCO) Analysis](https://agenciavitrineweb.com.br/en/insights/custom-erp-vs-off-the-shelf-saas)

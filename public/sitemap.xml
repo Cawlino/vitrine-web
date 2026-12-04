@@ -1,65 +1,462 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <!-- Página Inicial -->
   <url>
     <loc>https://agenciavitrineweb.com.br/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/" />
     <image:image>
       <image:loc>https://agenciavitrineweb.com.br/logo-vitrine-web.png</image:loc>
-      <image:title>Vitrine Web - Sistemas Web, Landing Pages e ERPs Sob Medida</image:title>
-      <image:caption>Vitrine Web: Desenvolvimento de sistemas web, landing pages de alta conversão e ERPs corporativos no Brasil.</image:caption>
+      <image:title>Vitrine Web - Sistemas Web, Landing Pages, ERPs e IA</image:title>
     </image:image>
     <image:image>
       <image:loc>https://agenciavitrineweb.com.br/thaissa-simitan.png</image:loc>
-      <image:title>Thaíssa Simitan - Landing Page Clínica de Alta Conversão</image:title>
-      <image:caption>Landing page editorial para psicologia clínica e sexologia desenvolvida pela Vitrine Web.</image:caption>
+      <image:title>Case Thaíssa Simitan - Landing Page Clínica</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/pacex.png</image:loc>
+      <image:title>Case PaceX AI - Aplicativo com Inteligência Artificial</image:title>
     </image:image>
   </url>
-
-  <!-- Página Satélite 1: Criação de Landing Pages -->
   <url>
     <loc>https://agenciavitrineweb.com.br/criacao-de-landing-page</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/criacao-de-landing-page" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/criacao-de-landing-page" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/high-conversion-landing-pages" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/criacao-de-landing-page" />
     <image:image>
       <image:loc>https://agenciavitrineweb.com.br/thaissa-simitan.png</image:loc>
-      <image:title>Landing Page Thaíssa Simitan - Psicologia Clínica e Sexologia</image:title>
-    </image:image>
-    <image:image>
-      <image:loc>https://agenciavitrineweb.com.br/dentista-cassiano.png</image:loc>
-      <image:title>Landing Page Dr. Cassiano - Odontologia de Alta Conversão</image:title>
+      <image:title>Landing Page Thaíssa Simitan - Psicologia Clínica</image:title>
     </image:image>
     <image:image>
       <image:loc>https://agenciavitrineweb.com.br/junior-moveis.png</image:loc>
       <image:title>Landing Page Júnior Móveis Sob Medida</image:title>
     </image:image>
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/dentista-cassiano.png</image:loc>
+      <image:title>Landing Page Dr. Cassiano - Odontologia</image:title>
+    </image:image>
   </url>
-
-  <!-- Página Satélite 2: Desenvolvimento de Sistemas Web -->
   <url>
     <loc>https://agenciavitrineweb.com.br/desenvolvimento-de-sistemas-web</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/desenvolvimento-de-sistemas-web" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/desenvolvimento-de-sistemas-web" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/custom-web-development" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/desenvolvimento-de-sistemas-web" />
     <image:image>
       <image:loc>https://agenciavitrineweb.com.br/pacex.png</image:loc>
       <image:title>PaceX AI - Sistema Web e Inteligência Artificial</image:title>
     </image:image>
   </url>
-
-  <!-- Página Satélite 3: Sistema ERP Sob Medida -->
   <url>
     <loc>https://agenciavitrineweb.com.br/sistema-erp-sob-medida</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/sistema-erp-sob-medida" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/sistema-erp-sob-medida" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/custom-erp-software" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/sistema-erp-sob-medida" />
     <image:image>
       <image:loc>https://agenciavitrineweb.com.br/gestao-funcionarios.png</image:loc>
       <image:title>Sistema ERP Sob Medida e Gestão Corporativa</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/automacao-e-agentes-de-ia</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/automacao-e-agentes-de-ia" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/automacao-e-agentes-de-ia" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/ai-agents-and-automation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/automacao-e-agentes-de-ia" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/pacex.png</image:loc>
+      <image:title>Agentes de IA e Automação Empresarial</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/cases</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/cases" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/cases" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/case-studies" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/cases" />
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/blog</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/blog" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/blog" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/insights" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/blog" />
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/logo-vitrine-web.png</image:loc>
+      <image:title>Vitrine Web - Nearshore Custom Software &amp; AI Engineering</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/pacex.png</image:loc>
+      <image:title>PaceX AI - Predictive AI Application</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/custom-web-development</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/custom-web-development" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/desenvolvimento-de-sistemas-web" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/desenvolvimento-de-sistemas-web" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/desenvolvimento-de-sistemas-web" />
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/custom-erp-software</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/custom-erp-software" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/sistema-erp-sob-medida" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/sistema-erp-sob-medida" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/sistema-erp-sob-medida" />
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/ai-agents-and-automation</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/ai-agents-and-automation" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/automacao-e-agentes-de-ia" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/automacao-e-agentes-de-ia" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/automacao-e-agentes-de-ia" />
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/high-conversion-landing-pages</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/high-conversion-landing-pages" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/criacao-de-landing-page" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/criacao-de-landing-page" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/criacao-de-landing-page" />
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/case-studies</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/case-studies" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/cases" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/cases" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/cases" />
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/insights</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/insights" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/blog" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/blog" />
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/sites-para-clinicas-e-medicos</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/sites-para-clinicas-e-medicos" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/sites-para-clinicas-e-medicos" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/sites-para-clinicas-e-medicos" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/thaissa-simitan.png</image:loc>
+      <image:title>Criação de Sites para Clínicas, Médicos e Psicólogos | Vitrine Web</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/sites-para-marcenarias-e-arquitetura</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/sites-para-marcenarias-e-arquitetura" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/sites-para-marcenarias-e-arquitetura" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/sites-para-marcenarias-e-arquitetura" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/junior-moveis.png</image:loc>
+      <image:title>Sites para Marcenarias, Móveis Planejados e Arquitetura | Vitrine Web</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/sites-para-advogados-e-escritorios</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/sites-para-advogados-e-escritorios" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/sites-para-advogados-e-escritorios" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/sites-para-advogados-e-escritorios" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/logo-vitrine-web.png</image:loc>
+      <image:title>Criação de Sites para Advogados e Escritórios (OAB) | Vitrine Web</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/cases/pacex-ai</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/cases/pacex-ai" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/cases/pacex-ai" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/case-studies/pacex-ai" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/cases/pacex-ai" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/pacex.png</image:loc>
+      <image:title>Aplicativo de Treino com Inteligência Artificial Preditiva</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/cases/thaissa-simitan</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/cases/thaissa-simitan" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/cases/thaissa-simitan" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/case-studies/thaissa-simitan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/cases/thaissa-simitan" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/thaissa-simitan.png</image:loc>
+      <image:title>Landing Page Editorial e SEO Local para Psicologia Clínica</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/cases/junior-moveis</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/cases/junior-moveis" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/cases/junior-moveis" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/case-studies/junior-moveis" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/cases/junior-moveis" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/junior-moveis.png</image:loc>
+      <image:title>Landing Page com Simulador de Orçamentos para Marcenaria Sob Medida</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/cases/adventista-play</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/cases/adventista-play" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/cases/adventista-play" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/case-studies/adventista-play" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/cases/adventista-play" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/adventistaplay.jpg</image:loc>
+      <image:title>Plataforma Educacional Gamificada com XP, Ofensivas e Lições Modulares</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/cases/dr-cassiano</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/cases/dr-cassiano" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/cases/dr-cassiano" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/case-studies/dr-cassiano" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/cases/dr-cassiano" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/dentista-cassiano.png</image:loc>
+      <image:title>Landing Page de Autoridade Médica e Ortodontia com Comparador Visual</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/cases/gestao-corporativa</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/cases/gestao-corporativa" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/cases/gestao-corporativa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/case-studies/corporate-erp" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/cases/gestao-corporativa" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/gestao-departamentos.png</image:loc>
+      <image:title>Sistema Web ERP Sob Medida para Colaboradores, Setores e Permissões</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/case-studies/pacex-ai</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/case-studies/pacex-ai" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/cases/pacex-ai" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/cases/pacex-ai" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/cases/pacex-ai" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/pacex.png</image:loc>
+      <image:title>Predictive AI Personal Training Platform &amp; Mobile App</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/case-studies/thaissa-simitan</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/case-studies/thaissa-simitan" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/cases/thaissa-simitan" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/cases/thaissa-simitan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/cases/thaissa-simitan" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/thaissa-simitan.png</image:loc>
+      <image:title>Editorial Healthcare Landing Page with 100/100 Technical SEO</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/case-studies/junior-moveis</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/case-studies/junior-moveis" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/cases/junior-moveis" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/cases/junior-moveis" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/cases/junior-moveis" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/junior-moveis.png</image:loc>
+      <image:title>Interactive Quote-Simulator Landing Page for Custom Cabinetry</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/case-studies/adventista-play</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/case-studies/adventista-play" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/cases/adventista-play" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/cases/adventista-play" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/cases/adventista-play" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/adventistaplay.jpg</image:loc>
+      <image:title>Gamified EdTech SaaS Platform with XP, Streaks &amp; Modular Lessons</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/case-studies/dr-cassiano</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/case-studies/dr-cassiano" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/cases/dr-cassiano" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/cases/dr-cassiano" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/cases/dr-cassiano" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/dentista-cassiano.png</image:loc>
+      <image:title>High-Authority Dental &amp; Orthodontics Conversion Landing Page</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/case-studies/corporate-erp</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/case-studies/corporate-erp" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/cases/gestao-corporativa" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/cases/gestao-corporativa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/cases/gestao-corporativa" />
+    <image:image>
+      <image:loc>https://agenciavitrineweb.com.br/gestao-departamentos.png</image:loc>
+      <image:title>Custom Web ERP for Workforce, Departments &amp; Role-Based Governance</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/blog/quanto-custa-uma-landing-page-profissional</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/blog/quanto-custa-uma-landing-page-profissional" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/blog/quanto-custa-uma-landing-page-profissional" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/blog/quanto-custa-uma-landing-page-profissional" />
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/blog/quanto-custa-um-sistema-web-sob-medida</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/blog/quanto-custa-um-sistema-web-sob-medida" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/blog/quanto-custa-um-sistema-web-sob-medida" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/insights/custom-software-development-cost-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/blog/quanto-custa-um-sistema-web-sob-medida" />
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/blog/quando-trocar-planilhas-por-um-erp-sob-medida</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/blog/quando-trocar-planilhas-por-um-erp-sob-medida" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/blog/quando-trocar-planilhas-por-um-erp-sob-medida" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/insights/custom-erp-vs-off-the-shelf-saas" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/blog/quando-trocar-planilhas-por-um-erp-sob-medida" />
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/blog/como-usar-agentes-de-ia-na-sua-empresa</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/blog/como-usar-agentes-de-ia-na-sua-empresa" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/blog/como-usar-agentes-de-ia-na-sua-empresa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/blog/como-usar-agentes-de-ia-na-sua-empresa" />
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/insights/custom-software-development-cost-guide</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/insights/custom-software-development-cost-guide" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/blog/quanto-custa-um-sistema-web-sob-medida" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/blog/quanto-custa-um-sistema-web-sob-medida" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/blog/quanto-custa-um-sistema-web-sob-medida" />
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/insights/why-hire-a-nearshore-software-team-in-brazil</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/insights/why-hire-a-nearshore-software-team-in-brazil" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/en/insights/why-hire-a-nearshore-software-team-in-brazil" />
+  </url>
+  <url>
+    <loc>https://agenciavitrineweb.com.br/en/insights/custom-erp-vs-off-the-shelf-saas</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://agenciavitrineweb.com.br/en/insights/custom-erp-vs-off-the-shelf-saas" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://agenciavitrineweb.com.br/blog/quando-trocar-planilhas-por-um-erp-sob-medida" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://agenciavitrineweb.com.br/blog/quando-trocar-planilhas-por-um-erp-sob-medida" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://agenciavitrineweb.com.br/blog/quando-trocar-planilhas-por-um-erp-sob-medida" />
   </url>
 </urlset>

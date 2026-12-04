@@ -1,6 +1,6 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "cleanUrls": false,
+  "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
     {
@@ -35,13 +35,6 @@
   ],
   "rewrites": [
     { "source": "/google1ff0d6f22124c931", "destination": "/google1ff0d6f22124c931.html" },
-    { "source": "/google1ff0d6f22124c931.html", "destination": "/google1ff0d6f22124c931.html" },
-    { "source": "/criacao-de-landing-page", "destination": "/criacao-de-landing-page/index.html" },
-    { "source": "/criacao-de-landing-page/(.*)", "destination": "/criacao-de-landing-page/index.html" },
-    { "source": "/desenvolvimento-de-sistemas-web", "destination": "/desenvolvimento-de-sistemas-web/index.html" },
-    { "source": "/desenvolvimento-de-sistemas-web/(.*)", "destination": "/desenvolvimento-de-sistemas-web/index.html" },
-    { "source": "/sistema-erp-sob-medida", "destination": "/sistema-erp-sob-medida/index.html" },
-    { "source": "/sistema-erp-sob-medida/(.*)", "destination": "/sistema-erp-sob-medida/index.html" },
-    { "source": "/((?!assets/|.*\\..*).*)", "destination": "/index.html" }
+    { "source": "/google1ff0d6f22124c931.html", "destination": "/google1ff0d6f22124c931.html" }
   ]
 }

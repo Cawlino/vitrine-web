@@ -1,5 +1,22 @@
 User-agent: *
 Allow: /
 
-# Sitemaps
+User-agent: Googlebot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
 Sitemap: https://agenciavitrineweb.com.br/sitemap.xml

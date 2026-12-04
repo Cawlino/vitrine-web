@@ -1,14 +1,22 @@
 import { flushSync } from 'react-dom';
-import { createRoot } from 'react-dom/client';
+import { createRoot, hydrateRoot } from 'react-dom/client';
 
 export function mountPage(page) {
-  const root = createRoot(document.getElementById('root'));
+  const container = document.getElementById('root');
+  if (!container) return;
 
+  if (container.firstElementChild) {
+    hydrateRoot(container, page);
+    return;
+  }
+
+  const root = createRoot(container);
   // Commit the first render before the browser captures the incoming page.
   flushSync(() => root.render(page));
 }
 
 export function shouldAnimatePageIntro() {
+  if (typeof window === 'undefined') return false;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return false;
 
   const previousUrl = window.navigation?.activation?.from?.url;

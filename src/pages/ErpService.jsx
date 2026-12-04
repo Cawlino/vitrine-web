@@ -19,9 +19,12 @@ import {
 import { Background2D } from '../components/Background2D';
 import { SatelliteHeader } from '../components/satellite/SatelliteHeader';
 import { MobileWhatsAppFab } from '../components/satellite/MobileWhatsAppFab';
+import { LeadBriefingSection } from '../components/LeadBriefingSection';
 import { Footer } from '../components/Footer';
 
-gsap.registerPlugin(ScrollTrigger);
+if (typeof window !== 'undefined') {
+  gsap.registerPlugin(ScrollTrigger);
+}
 
 export const ErpService = () => {
   const heroRef = useRef(null);
@@ -180,7 +183,7 @@ export const ErpService = () => {
 
   return (
     <div className="relative min-h-screen text-[#1E293B] antialiased selection:bg-[#1E293B] selection:text-white">
-      <SatelliteHeader currentSlug="sistema-erp-sob-medida" />
+      <SatelliteHeader currentSlug="sistema-erp-sob-medida" currentPath="/sistema-erp-sob-medida" locale="pt" />
       <Background2D watermarkText="ERPS SOB MEDIDA" />
 
       <main className="relative z-10 pt-28 sm:pt-36 md:pt-40">
@@ -682,9 +685,28 @@ export const ErpService = () => {
             </div>
           </div>
         </section>
+        {/* ================= RELATED CASES & GUIDES ================= */}
+        <section className="max-w-[100rem] mx-auto px-4 sm:px-8 md:px-12 lg:px-16 py-8">
+          <div className="rounded-3xl bg-white/90 border border-slate-200 p-7 sm:p-10 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <a href="/cases/gestao-corporativa" className="rounded-2xl border border-slate-200 p-5 hover:border-slate-900 transition-colors bg-slate-50/70">
+              <span className="text-xs font-bold uppercase tracking-wider text-blue-700">Case ERP</span>
+              <p className="font-bold mt-1">Gestão Corporativa: Sistema Web &amp; RH →</p>
+            </a>
+            <a href="/blog/quando-trocar-planilhas-por-um-erp-sob-medida" className="rounded-2xl border border-slate-200 p-5 hover:border-slate-900 transition-colors bg-slate-50/70">
+              <span className="text-xs font-bold uppercase tracking-wider text-emerald-700">Guia Operacional</span>
+              <p className="font-bold mt-1">Quando trocar planilhas por um ERP? →</p>
+            </a>
+            <a href="/automacao-e-agentes-de-ia" className="rounded-2xl border border-slate-200 p-5 hover:border-slate-900 transition-colors bg-slate-50/70">
+              <span className="text-xs font-bold uppercase tracking-wider text-indigo-700">Próximo Nível</span>
+              <p className="font-bold mt-1">Integrar Agentes de IA ao seu ERP →</p>
+            </a>
+          </div>
+        </section>
+
+        <LeadBriefingSection locale="pt" defaultService="Sistema ERP & Gestão Empresarial" />
       </main>
 
-      <Footer onNavigate={handleSatelliteNavigate} />
+      <Footer onNavigate={handleSatelliteNavigate} locale="pt" currentPath="/sistema-erp-sob-medida" />
       <MobileWhatsAppFab serviceMessage="Ol%C3%A1!%20Quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20gratuita%20de%20um%20ERP%20sob%20medida%20para%20minha%20empresa." />
     </div>
   );

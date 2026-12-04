@@ -1,0 +1,152 @@
+# Vitrine Web
+
+> Founder-led nearshore software engineering studio based in Brazil (UTC-3), serving companies in Brazil, Portugal, the United States, Canada, the UK, and Europe. Founded by Daniel Barrionuevo and Natanael Balbo.
+
+## Core Positioning
+- **Brazil & Portugal (PT):** High-conversion company websites & landing pages, custom web applications, bespoke ERPs, and AI agents. Primary contact via WhatsApp (+55 44 8868-0905) or briefing form.
+- **US, Canada & Europe (EN):** Nearshore custom software engineering (React, TypeScript, Node.js, Python, PostgreSQL/Supabase, Firebase, Applied AI / RAG) with 6+ hours of daily US Eastern time-zone overlap and 100% client IP ownership. Contact: contact@agenciavitrineweb.com.br.
+
+## Services (English — Global)
+- [Global Home (English — Nearshore Brazil)](https://agenciavitrineweb.com.br/en): Senior nearshore custom software, ERP & AI studio aligned with US & EU time zones (UTC-3).
+- [Custom Web & SaaS Development](https://agenciavitrineweb.com.br/en/custom-web-development): React, TypeScript, Node.js, PostgreSQL platforms with 100% IP ownership.
+- [Custom ERP Software](https://agenciavitrineweb.com.br/en/custom-erp-software): Bespoke cloud ERP eliminating spreadsheets and per-seat SaaS licensing.
+- [Enterprise AI Agents & Automation](https://agenciavitrineweb.com.br/en/ai-agents-and-automation): Private RAG search, tool-calling agents, and workflow automation.
+- [High-Conversion Landing Pages](https://agenciavitrineweb.com.br/en/high-conversion-landing-pages): Statically pre-rendered 98–100 Lighthouse pages.
+
+## Serviços (Português — Brasil & Portugal)
+- [Home (Português - Brasil & Portugal)](https://agenciavitrineweb.com.br/): Sites para empresas, sistemas web sob medida, ERPs e agentes de IA.
+- [Criação de Sites e Landing Pages](https://agenciavitrineweb.com.br/criacao-de-landing-page): Páginas ultrarrápidas (<1,2s), SEO 100/100 e conversão via WhatsApp.
+- [Desenvolvimento de Sistemas Web Sob Medida](https://agenciavitrineweb.com.br/desenvolvimento-de-sistemas-web): SaaS, portais corporativos e APIs em React, Node.js e TypeScript.
+- [Sistema ERP Sob Medida](https://agenciavitrineweb.com.br/sistema-erp-sob-medida): Gestão empresarial sem taxa por usuário e migração de planilhas.
+- [Automação e Agentes de IA](https://agenciavitrineweb.com.br/automacao-e-agentes-de-ia): Agentes de IA integrados ao WhatsApp, RAG corporativo, CRM e ERP.
+- [Sites para Clínicas e Médicos](https://agenciavitrineweb.com.br/sites-para-clinicas-e-medicos): Conformidade CFM/CRP/CRO e SEO Local.
+- [Sites para Marcenarias e Arquitetura](https://agenciavitrineweb.com.br/sites-para-marcenarias-e-arquitetura): Galerias rápidas e simulador de orçamento.
+- [Sites para Advogados e Escritórios](https://agenciavitrineweb.com.br/sites-para-advogados-e-escritorios): Conformidade Provimento 205/2021 OAB.
+
+## Case Studies
+- [PaceX AI](https://agenciavitrineweb.com.br/en/case-studies/pacex-ai) / [PT](https://agenciavitrineweb.com.br/cases/pacex-ai): Predictive AI Personal Training Platform & Mobile App
+- [Thaíssa Simitan](https://agenciavitrineweb.com.br/en/case-studies/thaissa-simitan) / [PT](https://agenciavitrineweb.com.br/cases/thaissa-simitan): Editorial Healthcare Landing Page with 100/100 Technical SEO
+- [Júnior Móveis](https://agenciavitrineweb.com.br/en/case-studies/junior-moveis) / [PT](https://agenciavitrineweb.com.br/cases/junior-moveis): Interactive Quote-Simulator Landing Page for Custom Cabinetry
+- [Adventista Play](https://agenciavitrineweb.com.br/en/case-studies/adventista-play) / [PT](https://agenciavitrineweb.com.br/cases/adventista-play): Gamified EdTech SaaS Platform with XP, Streaks & Modular Lessons
+- [Dr. Cassiano](https://agenciavitrineweb.com.br/en/case-studies/dr-cassiano) / [PT](https://agenciavitrineweb.com.br/cases/dr-cassiano): High-Authority Dental & Orthodontics Conversion Landing Page
+- [Corporate ERP](https://agenciavitrineweb.com.br/en/case-studies/corporate-erp) / [PT](https://agenciavitrineweb.com.br/cases/gestao-corporativa): Custom Web ERP for Workforce, Departments & Role-Based Governance
+
+## Pricing & Engineering Guides
+- [Quanto Custa uma Landing Page Profissional em 2026/2027? Guia Real de Preços e ROI](https://agenciavitrineweb.com.br/blog/quanto-custa-uma-landing-page-profissional)
+- [Quanto Custa Desenvolver um Sistema Web Sob Medida? Guia de Escopo, Prazo e Arquitetura](https://agenciavitrineweb.com.br/blog/quanto-custa-um-sistema-web-sob-medida)
+- [Quando Trocar Planilhas de Excel por um Sistema ERP Sob Medida?](https://agenciavitrineweb.com.br/blog/quando-trocar-planilhas-por-um-erp-sob-medida)
+- [Como Usar Agentes de IA na Sua Empresa em 2026/2027 (Sem Hype, Com Retorno Real)](https://agenciavitrineweb.com.br/blog/como-usar-agentes-de-ia-na-sua-empresa)
+- [Custom Software Development Cost in 2026/2027: US Onshore vs. Brazil Nearshore Guide](https://agenciavitrineweb.com.br/en/insights/custom-software-development-cost-guide)
+- [Why US & European Companies Hire Nearshore Software Engineering Teams in Brazil](https://agenciavitrineweb.com.br/en/insights/why-hire-a-nearshore-software-team-in-brazil)
+- [Custom ERP vs. Off-the-Shelf SaaS: 3-Year Total Cost of Ownership (TCO) Analysis](https://agenciavitrineweb.com.br/en/insights/custom-erp-vs-off-the-shelf-saas)
+
+
+---
+
+## Detailed Case Studies
+
+### PaceX AI (AI Product & Mobile/Web Engineering)
+- URL (EN): https://agenciavitrineweb.com.br/en/case-studies/pacex-ai
+- URL (PT): https://agenciavitrineweb.com.br/cases/pacex-ai
+- Stack: React Native, Expo, TypeScript, Tailwind CSS, React Query, RevenueCat, AI APIs
+- Summary: High-performance AI-native fitness ecosystem engineered to act as an adaptive personal trainer, lifting user engagement and subscription retention through predictive workout adjustments.
+- Solution: We built a cross-platform native experience using React Native, Expo, and React Query powered by AI coaching workflows that dynamically tailor routines, paired with RevenueCat for frictionless recurring billing.
+
+### Thaíssa Simitan (High-Conversion Landing Page & Local SEO)
+- URL (EN): https://agenciavitrineweb.com.br/en/case-studies/thaissa-simitan
+- URL (PT): https://agenciavitrineweb.com.br/cases/thaissa-simitan
+- Stack: HTML5 Semântico, Tailwind CSS, Schema.org Local, Vercel Edge, SEO Técnico
+- Summary: High-authority editorial web presence for a clinical psychology specialist, combining calm visual storytelling, 5.0-star social proof, structured local Schema.org markup, and instant appointment booking.
+- Solution: We engineered a bespoke dark-mode editorial page with semantic markup, custom Psychologist JSON-LD structured data, HSTS-hardened Vercel Edge hosting, and frictionless booking CTAs.
+
+### Júnior Móveis (High-Conversion Landing Page & Lead Qualification)
+- URL (EN): https://agenciavitrineweb.com.br/en/case-studies/junior-moveis
+- URL (PT): https://agenciavitrineweb.com.br/cases/junior-moveis
+- Stack: HTML5 Semântico, Tailwind CSS, JavaScript ES6+, Simulador Interativo, Vercel Edge
+- Summary: Strategic showcase and conversion engine for a bespoke cabinetry workshop, pairing real craftsmanship photography, 5-star reviews, and an interactive estimator that qualifies leads before sales outreach.
+- Solution: We engineered a lightweight custom page with curated project galleries and an interactive scope configurator that packages project context directly into qualified sales inquiries.
+
+### Adventista Play (SaaS Product & Gamification Engineering)
+- URL (EN): https://agenciavitrineweb.com.br/en/case-studies/adventista-play
+- URL (PT): https://agenciavitrineweb.com.br/cases/adventista-play
+- Stack: React Native, Expo, Supabase, Tailwind CSS, Gamificação
+- Summary: EdTech product inspired by category-leading habit apps, combining daily streaks, XP progression, and modular study tracks to drive recurring daily engagement.
+- Solution: We engineered a gamified mobile/web architecture powered by React Native, Expo, and Supabase (PostgreSQL), tracking streak continuity, lesson progress, and real-time user progression.
+
+### Dr. Cassiano (Healthcare Conversion Design & Engineering)
+- URL (EN): https://agenciavitrineweb.com.br/en/case-studies/dr-cassiano
+- URL (PT): https://agenciavitrineweb.com.br/cases/dr-cassiano
+- Stack: React, Vite, CSS Moderno, Comparador Interativo, CRO
+- Summary: Conversion-focused clinical landing page translating 31 years of orthodontic authority into high-value private consultations.
+- Solution: We engineered a bespoke React + Vite landing page pairing clinical authority copy, interactive visual elements, and high-intent booking CTAs tuned for paid search traffic.
+
+### Corporate ERP (Custom ERP & Internal Operations Software)
+- URL (EN): https://agenciavitrineweb.com.br/en/case-studies/corporate-erp
+- URL (PT): https://agenciavitrineweb.com.br/cases/gestao-corporativa
+- Stack: React 18, TypeScript, Vite, Material UI, Firebase Auth, Cloud Firestore, Yup
+- Summary: Custom internal web ERP engineered to replace fragmented spreadsheets with centralized employee records, department hierarchies, batch assignments, and executive dashboards.
+- Solution: We delivered a strongly typed React + TypeScript application backed by Firebase Auth and Cloud Firestore, featuring schema-validated forms (React Hook Form + Yup) and batch assignment workflows that resolve circular entity dependencies cleanly.
+
+---
+
+## Detailed Guides & Market Benchmarks
+
+### Quanto Custa uma Landing Page Profissional em 2026/2027? Guia Real de Preços e ROI
+- URL: https://agenciavitrineweb.com.br/blog/quanto-custa-uma-landing-page-profissional
+- Summary: Veja as faixas reais de investimento no mercado brasileiro, por que páginas baratas custam caro no Google Ads e como avaliar o retorno sobre investimento.
+Faixas referenciais de mercado no Brasil (2026/2027):
+- Template pronto / Elementor básico | R$ 800 – R$ 1.800 | 3,5s – 6,0s (lento) | Testes iniciais sem tráfego pago relevante
+- Landing Page Sob Medida (Copy + Design + Código) | R$ 2.500 – R$ 6.500 | 0,6s – 1,2s (95–100) | Empresas, clínicas e serviços que investem em Google/Meta Ads e SEO
+- Página Comercial + Simulador / Integrações CRM | R$ 6.500 – R$ 12.000+ | 0,7s – 1,3s (95–100) | Marcenarias, B2B e operações com qualificação automática de leads
+
+### Quanto Custa Desenvolver um Sistema Web Sob Medida? Guia de Escopo, Prazo e Arquitetura
+- URL: https://agenciavitrineweb.com.br/blog/quanto-custa-um-sistema-web-sob-medida
+- Summary: Um guia prático para diretores e fundadores estimarem investimento, prazo e arquitetura de sistemas web personalizados, portais e plataformas SaaS.
+Estimativas referenciais de sistemas web sob medida no Brasil:
+- MVP / Portal Enxuto | R$ 15.000 – R$ 35.000 | 4 a 8 semanas | Portal de clientes, agendamento próprio, painel de indicadores
+- Sistema Operacional / SaaS Intermediário | R$ 35.000 – R$ 85.000 | 2 a 4 meses | Plataforma com pagamentos, permissões por perfil, integrações via API
+- ERP Corporativo / Ecossistema Complexo | R$ 85.000 – R$ 200.000+ | 4 a 8 meses | ERP multi-setor, IA embarcada, migração de legado e app mobile
+
+### Quando Trocar Planilhas de Excel por um Sistema ERP Sob Medida?
+- URL: https://agenciavitrineweb.com.br/blog/quando-trocar-planilhas-por-um-erp-sob-medida
+- Summary: Descubra os sinais claros de colapso operacional em planilhas e como planejar uma migração gradual para um ERP próprio sem parar a operação.
+Planilhas vs. ERP de Prateleira vs. ERP Sob Medida:
+- Aderência ao seu fluxo | Alta no início, caótica depois | Baixa (você se adapta ao software) | 100% moldado à sua operação
+- Permissões e Auditoria | Quase nenhuma (risco de apagar dados) | Boa, mas rígida | Granular por cargo, setor e ação
+- Custo por usuário | Baixo, mas alto custo de retrabalho | Cresce a cada novo funcionário | Sem taxa por usuário adicional
+- Integrações e IA | Manual / copiar e colar | Limitado a módulos pagos | Integração nativa com WhatsApp, bancos e IA
+
+### Como Usar Agentes de IA na Sua Empresa em 2026/2027 (Sem Hype, Com Retorno Real)
+- URL: https://agenciavitrineweb.com.br/blog/como-usar-agentes-de-ia-na-sua-empresa
+- Summary: Deixe de lado chatbots engessados que irritam clientes: entenda como agentes de IA integrados ao seu banco de dados reduzem custos e aceleram vendas.
+Onde Agentes de IA geram retorno mais rápido em empresas:
+- Pré-atendimento & Qualificação WhatsApp | Responde em segundos 24/7, consulta catálogo/agenda e passa lead quente ao vendedor | Aumento imediato na taxa de resposta e conversão
+- Base Interna com RAG | Responde dúvidas da equipe lendo PDFs, contratos, manuais e histórico do ERP | Economia de horas de consulta e treinamento
+- Triagem Financeira & Operacional | Lê documentos/notas, valida regras e lança rascunhos no sistema interno | Menos erros manuais e fechamento mais rápido
+
+### Custom Software Development Cost in 2026/2027: US Onshore vs. Brazil Nearshore Guide
+- URL: https://agenciavitrineweb.com.br/en/insights/custom-software-development-cost-guide
+- Summary: A practical budget benchmark for CTOs, founders, and COOs evaluating custom web applications, AI workflows, and nearshore software engineering in Brazil.
+2026/2027 Custom Software Budget Benchmarks (USD):
+- High-Conversion B2B Landing Page / Microsite | $8,000 – $18,000 | $2,500 – $6,000 | 1 – 2 weeks
+- Focused SaaS MVP / Client Portal | $45,000 – $95,000 | $12,000 – $30,000 | 5 – 8 weeks
+- Full Custom Web Platform / AI-Integrated Product | $95,000 – $220,000 | $30,000 – $75,000 | 2 – 4 months
+- Custom Internal ERP & Operations Suite | $120,000 – $300,000+ | $35,000 – $90,000+ | 3 – 6 months
+
+### Why US & European Companies Hire Nearshore Software Engineering Teams in Brazil
+- URL: https://agenciavitrineweb.com.br/en/insights/why-hire-a-nearshore-software-team-in-brazil
+- Summary: Time-zone alignment, cultural proximity, engineering depth, and how boutique senior studios outperform bloated outsourcing vendors.
+Nearshore Brazil vs. Traditional Offshore Outsourcing:
+- US East Coast Overlap | 6 to 8 working hours/day | 0 to 2 hours/day
+- UK & Western Europe Overlap | 4 to 5 working hours/day | 2 to 4 hours/day
+- Communication Loop | Same-day Slack, GitHub PRs & live architecture calls | 24–48h async wait cycles
+- Boutique Senior Access | Work directly with the founding engineers writing the code | Account managers shielding junior rotating teams
+
+### Custom ERP vs. Off-the-Shelf SaaS: 3-Year Total Cost of Ownership (TCO) Analysis
+- URL: https://agenciavitrineweb.com.br/en/insights/custom-erp-vs-off-the-shelf-saas
+- Summary: When growing operations hit the wall of per-seat SaaS pricing and brittle spreadsheets, a focused custom web ERP often pays for itself within 12–18 months.
+3-Year Total Cost & Operational Fit (50-User Company):
+- Licensing (50 seats × $80/mo × 36m) | $144,000+ (recurring forever) | $0 per-seat license fees
+- Implementation & Custom Consultants | $25,000 – $60,000 | Included in milestone build ($35k – $80k)
+- Workflow Fit | Forces teams back into shadow spreadsheets | 100% mapped to your exact approvals & KPIs
+- AI & API Automation | Locked behind enterprise add-on tiers | Native APIs, RAG search & automated reporting

@@ -26,10 +26,10 @@ export default defineConfig({
     rollupOptions: {
       input: {
         main: resolve(import.meta.dirname, 'index.html'),
-        landingPage: resolve(import.meta.dirname, 'criacao-de-landing-page/index.html'),
-        sistemasWeb: resolve(import.meta.dirname, 'desenvolvimento-de-sistemas-web/index.html'),
-        erp: resolve(import.meta.dirname, 'sistema-erp-sob-medida/index.html'),
       },
     },
+  },
+  ssr: {
+    noExternal: ['lucide-react'],
   },
 })

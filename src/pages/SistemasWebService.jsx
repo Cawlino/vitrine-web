@@ -20,9 +20,12 @@ import {
 import { Background2D } from '../components/Background2D';
 import { SatelliteHeader } from '../components/satellite/SatelliteHeader';
 import { MobileWhatsAppFab } from '../components/satellite/MobileWhatsAppFab';
+import { LeadBriefingSection } from '../components/LeadBriefingSection';
 import { Footer } from '../components/Footer';
 
-gsap.registerPlugin(ScrollTrigger);
+if (typeof window !== 'undefined') {
+  gsap.registerPlugin(ScrollTrigger);
+}
 
 export const SistemasWebService = () => {
   const heroRef = useRef(null);
@@ -181,7 +184,7 @@ export const SistemasWebService = () => {
 
   return (
     <div className="relative min-h-screen text-[#1E293B] antialiased selection:bg-[#1E293B] selection:text-white">
-      <SatelliteHeader currentSlug="desenvolvimento-de-sistemas-web" />
+      <SatelliteHeader currentSlug="desenvolvimento-de-sistemas-web" currentPath="/desenvolvimento-de-sistemas-web" locale="pt" />
       <Background2D watermarkText="SISTEMAS WEB" />
 
       <main className="relative z-10 pt-28 sm:pt-36 md:pt-40">
@@ -683,9 +686,28 @@ export const SistemasWebService = () => {
             </div>
           </div>
         </section>
+        {/* ================= RELATED CASES & GUIDES ================= */}
+        <section className="max-w-[100rem] mx-auto px-4 sm:px-8 md:px-12 lg:px-16 py-8">
+          <div className="rounded-3xl bg-white/90 border border-slate-200 p-7 sm:p-10 grid grid-cols-1 md:grid-cols-3 gap-4">
+            <a href="/cases/pacex-ai" className="rounded-2xl border border-slate-200 p-5 hover:border-slate-900 transition-colors bg-slate-50/70">
+              <span className="text-xs font-bold uppercase tracking-wider text-blue-700">Case Real</span>
+              <p className="font-bold mt-1">PaceX AI: App com Inteligência Artificial →</p>
+            </a>
+            <a href="/cases/adventista-play" className="rounded-2xl border border-slate-200 p-5 hover:border-slate-900 transition-colors bg-slate-50/70">
+              <span className="text-xs font-bold uppercase tracking-wider text-blue-700">Case SaaS</span>
+              <p className="font-bold mt-1">Adventista Play: Plataforma Gamificada →</p>
+            </a>
+            <a href="/blog/quanto-custa-um-sistema-web-sob-medida" className="rounded-2xl border border-slate-200 p-5 hover:border-slate-900 transition-colors bg-slate-50/70">
+              <span className="text-xs font-bold uppercase tracking-wider text-emerald-700">Guia de Investimento</span>
+              <p className="font-bold mt-1">Quanto custa um Sistema Web Sob Medida? →</p>
+            </a>
+          </div>
+        </section>
+
+        <LeadBriefingSection locale="pt" defaultService="Sistema Web Sob Medida / SaaS" />
       </main>
 
-      <Footer onNavigate={handleSatelliteNavigate} />
+      <Footer onNavigate={handleSatelliteNavigate} locale="pt" currentPath="/desenvolvimento-de-sistemas-web" />
       <MobileWhatsAppFab serviceMessage="Ol%C3%A1!%20Gostaria%20de%20conversar%20com%20um%20Tech%20Lead%20sobre%20o%20desenvolvimento%20de%20um%20Sistema%20Web%20sob%20medida." />
     </div>
   );

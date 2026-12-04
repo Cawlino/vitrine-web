@@ -19,9 +19,12 @@ import {
 import { Background2D } from '../components/Background2D';
 import { SatelliteHeader } from '../components/satellite/SatelliteHeader';
 import { MobileWhatsAppFab } from '../components/satellite/MobileWhatsAppFab';
+import { LeadBriefingSection } from '../components/LeadBriefingSection';
 import { Footer } from '../components/Footer';
 
-gsap.registerPlugin(ScrollTrigger);
+if (typeof window !== 'undefined') {
+  gsap.registerPlugin(ScrollTrigger);
+}
 
 export const LandingPageService = () => {
   const heroRef = useRef(null);
@@ -186,7 +189,7 @@ export const LandingPageService = () => {
 
   return (
     <div className="relative min-h-screen text-[#1E293B] antialiased selection:bg-[#1E293B] selection:text-white">
-      <SatelliteHeader currentSlug="criacao-de-landing-page" />
+      <SatelliteHeader currentSlug="criacao-de-landing-page" currentPath="/criacao-de-landing-page" locale="pt" />
       <Background2D watermarkText="LANDING PAGES" />
 
       <main className="relative z-10 pt-28 sm:pt-36 md:pt-40">
@@ -208,9 +211,9 @@ export const LandingPageService = () => {
             ref={titleRef}
             className="font-['Space_Grotesk'] text-3xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black tracking-tight leading-[1.08] sm:leading-[1.05] text-[#1E293B] max-w-6xl break-words"
           >
-            Criação de site de uma página <br className="hidden sm:inline" />
+            Sites para empresas e <br className="hidden sm:inline" />
             <span className="text-slate-900 underline decoration-blue-500/40 decoration-4">
-              para empresas
+              landing pages de alta conversão
             </span>
           </h1>
 
@@ -756,9 +759,40 @@ export const LandingPageService = () => {
             </div>
           </div>
         </section>
+        {/* ================= VERTICAL SOLUTIONS & PRICING GUIDE ================= */}
+        <section className="max-w-[100rem] mx-auto px-4 sm:px-8 md:px-12 lg:px-16 py-10">
+          <div className="rounded-3xl bg-white/90 border border-slate-200 p-7 sm:p-10">
+            <h2 className="font-['Space_Grotesk'] text-2xl sm:text-3xl font-black mb-3">
+              Soluções especializadas por segmento e guias de investimento
+            </h2>
+            <p className="text-slate-600 text-sm sm:text-base mb-6 max-w-3xl">
+              Explore nossas páginas dedicadas por nicho e veja as faixas reais de investimento antes de pedir seu orçamento sob medida.
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              <a href="/sites-para-clinicas-e-medicos" className="rounded-2xl border border-slate-200 p-5 hover:border-slate-900 transition-colors bg-slate-50/70">
+                <span className="text-xs font-bold uppercase tracking-wider text-blue-700">Saúde &amp; Clínicas</span>
+                <p className="font-bold mt-1">Sites para Clínicas, Médicos e Psicólogos →</p>
+              </a>
+              <a href="/sites-para-marcenarias-e-arquitetura" className="rounded-2xl border border-slate-200 p-5 hover:border-slate-900 transition-colors bg-slate-50/70">
+                <span className="text-xs font-bold uppercase tracking-wider text-blue-700">Móveis &amp; Obras</span>
+                <p className="font-bold mt-1">Sites para Marcenarias e Arquitetura →</p>
+              </a>
+              <a href="/sites-para-advogados-e-escritorios" className="rounded-2xl border border-slate-200 p-5 hover:border-slate-900 transition-colors bg-slate-50/70">
+                <span className="text-xs font-bold uppercase tracking-wider text-blue-700">Jurídico (OAB)</span>
+                <p className="font-bold mt-1">Sites para Advogados e Escritórios →</p>
+              </a>
+              <a href="/blog/quanto-custa-uma-landing-page-profissional" className="rounded-2xl border border-slate-200 p-5 hover:border-slate-900 transition-colors bg-slate-50/70">
+                <span className="text-xs font-bold uppercase tracking-wider text-emerald-700">Guia de Preços</span>
+                <p className="font-bold mt-1">Quanto custa uma Landing Page em 2026? →</p>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <LeadBriefingSection locale="pt" defaultService="Site para Empresa / Landing Page" />
       </main>
 
-      <Footer onNavigate={handleSatelliteNavigate} />
+      <Footer onNavigate={handleSatelliteNavigate} locale="pt" currentPath="/criacao-de-landing-page" />
       <MobileWhatsAppFab serviceMessage="Ol%C3%A1!%20Gostaria%20de%20um%20diagn%C3%B3stico%20gratuito%20para%20uma%20Landing%20Page%20de%20alta%20convers%C3%A3o." />
     </div>
   );

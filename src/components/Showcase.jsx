@@ -3,7 +3,9 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { HoverDeformImage } from './HoverDeformImage';
 
-gsap.registerPlugin(ScrollTrigger);
+if (typeof window !== 'undefined') {
+  gsap.registerPlugin(ScrollTrigger);
+}
 
 const projects = [
   {
@@ -359,14 +361,7 @@ export const Showcase = ({ onNavigate, returnToProjectId }) => {
                   </div>
 
                   <div className={`mt-4 md:mt-6 flex flex-col items-start gap-3 ${!isEven ? 'lg:ml-8' : ''}`}>
-                    <button 
-                      data-cursor="hover"
-                      onClick={() => onNavigate('project', project.id)}
-                      aria-label={`Ver estudo de caso completo do projeto ${project.title}`}
-                      className="px-6 py-3 md:px-8 md:py-4 border border-current rounded-full uppercase tracking-widest text-xs md:text-sm hover:bg-[#1E293B] hover:text-[#F0F4F8] transition-colors duration-300"
-                    >
-                      Ver Estudo de Caso
-                    </button>
+                    <a href={`/cases/${({ pacex: 'pacex-ai', 'thaissa-simitan': 'thaissa-simitan', 'junior-moveis': 'junior-moveis', 'adventista-play': 'adventista-play', 'dentista-cassiano': 'dr-cassiano', 'gestao-colaboradores': 'gestao-corporativa' })[project.id] || project.id}`} data-cursor="hover" aria-label={`Ver estudo de caso completo do projeto ${project.title}`} className="px-6 py-3 md:px-8 md:py-4 border border-current rounded-full uppercase tracking-widest text-xs md:text-sm hover:bg-[#1E293B] hover:text-[#F0F4F8] transition-colors duration-300">Ver Estudo de Caso</a>
 
                     {project.liveUrl && (
                       <a
