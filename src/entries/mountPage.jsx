@@ -1,6 +1,12 @@
 import { flushSync } from 'react-dom';
 import { createRoot, hydrateRoot } from 'react-dom/client';
 
+let hasNavigatedClientSide = false;
+
+export function markSpaNavigation() {
+  hasNavigatedClientSide = true;
+}
+
 export function mountPage(page) {
   const container = document.getElementById('root');
   if (!container) return;
@@ -11,12 +17,12 @@ export function mountPage(page) {
   }
 
   const root = createRoot(container);
-  // Commit the first render before the browser captures the incoming page.
   flushSync(() => root.render(page));
 }
 
 export function shouldAnimatePageIntro() {
   if (typeof window === 'undefined') return false;
+  if (hasNavigatedClientSide) return false;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return false;
 
   const previousUrl = window.navigation?.activation?.from?.url;

@@ -1,7 +1,5 @@
 import React, { useState } from 'react';
 import { ArrowRight, Bot, BrainCircuit, CheckCircle2, ChevronDown, Database, ShieldCheck, Workflow } from 'lucide-react';
-import { Background2D } from '../components/Background2D';
-import { SatelliteHeader } from '../components/satellite/SatelliteHeader';
 import { MobileWhatsAppFab } from '../components/satellite/MobileWhatsAppFab';
 import { LeadBriefingSection } from '../components/LeadBriefingSection';
 import { Footer } from '../components/Footer';
@@ -53,9 +51,6 @@ export const AiAutomationService = () => {
 
   return (
     <div className="relative min-h-screen text-[#1E293B] antialiased selection:bg-[#1E293B] selection:text-white">
-      <SatelliteHeader currentSlug="automacao-e-agentes-de-ia" currentPath="/automacao-e-agentes-de-ia" locale="pt" />
-      <Background2D watermarkText="AGENTES DE IA" />
-
       <main className="relative z-10 pt-28 sm:pt-36 md:pt-40">
         <section className="max-w-[100rem] mx-auto px-4 sm:px-8 md:px-12 lg:px-16 pb-16 sm:pb-24">
           <nav aria-label="Breadcrumb" className="mb-6 text-xs uppercase tracking-widest text-slate-500 flex items-center gap-2">

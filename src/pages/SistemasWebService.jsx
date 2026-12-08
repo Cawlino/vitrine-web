@@ -17,8 +17,6 @@ import {
   Code2,
   Sparkles,
 } from 'lucide-react';
-import { Background2D } from '../components/Background2D';
-import { SatelliteHeader } from '../components/satellite/SatelliteHeader';
 import { MobileWhatsAppFab } from '../components/satellite/MobileWhatsAppFab';
 import { LeadBriefingSection } from '../components/LeadBriefingSection';
 import { Footer } from '../components/Footer';
@@ -84,21 +82,13 @@ export const SistemasWebService = () => {
     });
 
     return () => {
-      ScrollTrigger.getAll().forEach((st) => st.kill());
+      ScrollTrigger.getAll().forEach((st) => {
+        if (!String(st.vars?.id || '').startsWith('bg-')) {
+          st.kill();
+        }
+      });
     };
   }, []);
-
-  const handleSatelliteNavigate = (view, hash) => {
-    if (hash === '#contato') {
-      if (window.lenis) {
-        window.lenis.scrollTo('#contato', { duration: 1.2 });
-      } else {
-        document.querySelector('#contato')?.scrollIntoView({ behavior: 'smooth' });
-      }
-    } else {
-      window.location.href = `/${hash || ''}`;
-    }
-  };
 
   const capabilities = [
     {
@@ -184,9 +174,6 @@ export const SistemasWebService = () => {
 
   return (
     <div className="relative min-h-screen text-[#1E293B] antialiased selection:bg-[#1E293B] selection:text-white">
-      <SatelliteHeader currentSlug="desenvolvimento-de-sistemas-web" currentPath="/desenvolvimento-de-sistemas-web" locale="pt" />
-      <Background2D watermarkText="SISTEMAS WEB" />
-
       <main className="relative z-10 pt-28 sm:pt-36 md:pt-40">
         {/* ================= HERO SECTION ================= */}
         <section
@@ -707,7 +694,7 @@ export const SistemasWebService = () => {
         <LeadBriefingSection locale="pt" defaultService="Sistema Web Sob Medida / SaaS" />
       </main>
 
-      <Footer onNavigate={handleSatelliteNavigate} locale="pt" currentPath="/desenvolvimento-de-sistemas-web" />
+      <Footer locale="pt" currentPath="/desenvolvimento-de-sistemas-web" />
       <MobileWhatsAppFab serviceMessage="Ol%C3%A1!%20Gostaria%20de%20conversar%20com%20um%20Tech%20Lead%20sobre%20o%20desenvolvimento%20de%20um%20Sistema%20Web%20sob%20medida." />
     </div>
   );

@@ -16,8 +16,6 @@ import {
   ArrowRight,
   Sparkles,
 } from 'lucide-react';
-import { Background2D } from '../components/Background2D';
-import { SatelliteHeader } from '../components/satellite/SatelliteHeader';
 import { MobileWhatsAppFab } from '../components/satellite/MobileWhatsAppFab';
 import { LeadBriefingSection } from '../components/LeadBriefingSection';
 import { Footer } from '../components/Footer';
@@ -83,21 +81,13 @@ export const ErpService = () => {
     });
 
     return () => {
-      ScrollTrigger.getAll().forEach((st) => st.kill());
+      ScrollTrigger.getAll().forEach((st) => {
+        if (!String(st.vars?.id || '').startsWith('bg-')) {
+          st.kill();
+        }
+      });
     };
   }, []);
-
-  const handleSatelliteNavigate = (view, hash) => {
-    if (hash === '#contato') {
-      if (window.lenis) {
-        window.lenis.scrollTo('#contato', { duration: 1.2 });
-      } else {
-        document.querySelector('#contato')?.scrollIntoView({ behavior: 'smooth' });
-      }
-    } else {
-      window.location.href = `/${hash || ''}`;
-    }
-  };
 
   const modules = [
     {
@@ -183,9 +173,6 @@ export const ErpService = () => {
 
   return (
     <div className="relative min-h-screen text-[#1E293B] antialiased selection:bg-[#1E293B] selection:text-white">
-      <SatelliteHeader currentSlug="sistema-erp-sob-medida" currentPath="/sistema-erp-sob-medida" locale="pt" />
-      <Background2D watermarkText="ERPS SOB MEDIDA" />
-
       <main className="relative z-10 pt-28 sm:pt-36 md:pt-40">
         {/* ================= HERO SECTION ================= */}
         <section
@@ -706,7 +693,7 @@ export const ErpService = () => {
         <LeadBriefingSection locale="pt" defaultService="Sistema ERP & Gestão Empresarial" />
       </main>
 
-      <Footer onNavigate={handleSatelliteNavigate} locale="pt" currentPath="/sistema-erp-sob-medida" />
+      <Footer locale="pt" currentPath="/sistema-erp-sob-medida" />
       <MobileWhatsAppFab serviceMessage="Ol%C3%A1!%20Quero%20agendar%20uma%20demonstra%C3%A7%C3%A3o%20gratuita%20de%20um%20ERP%20sob%20medida%20para%20minha%20empresa." />
     </div>
   );

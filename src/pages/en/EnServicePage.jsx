@@ -1,7 +1,5 @@
 import React, { useState } from 'react';
 import { ArrowRight, CheckCircle2, ChevronDown } from 'lucide-react';
-import { Background2D } from '../../components/Background2D';
-import { SatelliteHeader } from '../../components/satellite/SatelliteHeader';
 import { LeadBriefingSection } from '../../components/LeadBriefingSection';
 import { Footer } from '../../components/Footer';
 
@@ -112,9 +110,6 @@ export const EnServicePage = ({ serviceKey }) => {
 
   return (
     <div className="relative min-h-screen text-[#1E293B] antialiased selection:bg-[#1E293B] selection:text-white">
-      <SatelliteHeader currentSlug={data.slug} currentPath={data.path} locale="en" />
-      <Background2D watermarkText={data.watermark} />
-
       <main className="relative z-10 pt-28 sm:pt-36 md:pt-40">
         <section className="max-w-[100rem] mx-auto px-4 sm:px-8 md:px-12 lg:px-16 pb-16">
           <nav aria-label="Breadcrumb" className="mb-6 text-xs uppercase tracking-widest text-slate-500 flex items-center gap-2">

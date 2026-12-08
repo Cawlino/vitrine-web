@@ -1,7 +1,5 @@
 import React from 'react';
 import { ArrowRight, Bot, Calendar, CheckCircle2, Clock, Code2, Flame, Globe2, LayoutDashboard, ShieldCheck } from 'lucide-react';
-import { Background2D } from '../../components/Background2D';
-import { SatelliteHeader } from '../../components/satellite/SatelliteHeader';
 import { LeadBriefingSection } from '../../components/LeadBriefingSection';
 import { Footer } from '../../components/Footer';
 import { caseStudies } from '../../data/casesData';
@@ -40,9 +38,6 @@ export const EnHomePage = () => {
 
   return (
     <div className="relative min-h-screen text-[#1E293B] antialiased selection:bg-[#1E293B] selection:text-white">
-      <SatelliteHeader currentSlug="en-home" currentPath="/en" locale="en" />
-      <Background2D watermarkText="VITRINE WEB" />
-
       <main className="relative z-10 pt-28 sm:pt-36 md:pt-40">
         {/* Hero */}
         <section className="max-w-[100rem] mx-auto px-4 sm:px-8 md:px-12 lg:px-16 pb-16 sm:pb-24">

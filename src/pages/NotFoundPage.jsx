@@ -1,14 +1,9 @@
 import React from 'react';
-import { Background2D } from '../components/Background2D';
-import { SatelliteHeader } from '../components/satellite/SatelliteHeader';
 import { Footer } from '../components/Footer';
 
 export const NotFoundPage = () => {
   return (
     <div className="relative min-h-screen text-[#1E293B] antialiased">
-      <SatelliteHeader currentSlug="not-found" currentPath="/" locale="pt" />
-      <Background2D watermarkText="404" />
-
       <main className="relative z-10 pt-36 pb-20 px-4 sm:px-8 max-w-4xl mx-auto text-center">
         <p className="text-xs font-bold uppercase tracking-widest text-blue-700">Erro 404 • Page Not Found</p>
         <h1 className="font-['Space_Grotesk'] text-4xl sm:text-6xl font-black tracking-tight mt-4">

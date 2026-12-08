@@ -16,8 +16,6 @@ import {
   ExternalLink,
   Sparkles,
 } from 'lucide-react';
-import { Background2D } from '../components/Background2D';
-import { SatelliteHeader } from '../components/satellite/SatelliteHeader';
 import { MobileWhatsAppFab } from '../components/satellite/MobileWhatsAppFab';
 import { LeadBriefingSection } from '../components/LeadBriefingSection';
 import { Footer } from '../components/Footer';
@@ -85,21 +83,13 @@ export const LandingPageService = () => {
     });
 
     return () => {
-      ScrollTrigger.getAll().forEach((st) => st.kill());
+      ScrollTrigger.getAll().forEach((st) => {
+        if (!String(st.vars?.id || '').startsWith('bg-')) {
+          st.kill();
+        }
+      });
     };
   }, []);
-
-  const handleSatelliteNavigate = (view, hash) => {
-    if (hash === '#contato') {
-      if (window.lenis) {
-        window.lenis.scrollTo('#contato', { duration: 1.2 });
-      } else {
-        document.querySelector('#contato')?.scrollIntoView({ behavior: 'smooth' });
-      }
-    } else {
-      window.location.href = `/${hash || ''}`;
-    }
-  };
 
   const pillars = [
     {
@@ -189,9 +179,6 @@ export const LandingPageService = () => {
 
   return (
     <div className="relative min-h-screen text-[#1E293B] antialiased selection:bg-[#1E293B] selection:text-white">
-      <SatelliteHeader currentSlug="criacao-de-landing-page" currentPath="/criacao-de-landing-page" locale="pt" />
-      <Background2D watermarkText="LANDING PAGES" />
-
       <main className="relative z-10 pt-28 sm:pt-36 md:pt-40">
         {/* ================= HERO SECTION ================= */}
         <section
@@ -792,7 +779,7 @@ export const LandingPageService = () => {
         <LeadBriefingSection locale="pt" defaultService="Site para Empresa / Landing Page" />
       </main>
 
-      <Footer onNavigate={handleSatelliteNavigate} locale="pt" currentPath="/criacao-de-landing-page" />
+      <Footer locale="pt" currentPath="/criacao-de-landing-page" />
       <MobileWhatsAppFab serviceMessage="Ol%C3%A1!%20Gostaria%20de%20um%20diagn%C3%B3stico%20gratuito%20para%20uma%20Landing%20Page%20de%20alta%20convers%C3%A3o." />
     </div>
   );

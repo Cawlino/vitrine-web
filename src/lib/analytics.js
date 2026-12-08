@@ -87,6 +87,21 @@ export function trackEvent(eventName, params = {}) {
   }
 }
 
+export function trackPageView(pathname, title) {
+  if (typeof window === 'undefined') return;
+  try {
+    if (typeof window.gtag === 'function') {
+      window.gtag('event', 'page_view', {
+        page_path: pathname,
+        page_title: title || document.title,
+        page_location: window.location.href,
+      });
+    }
+  } catch {
+    // Ignore gtag failure
+  }
+}
+
 export function initAnalytics() {
   if (typeof window === 'undefined' || initialized) return;
   initialized = true;

@@ -27,16 +27,20 @@ export const SmoothScrollProvider = ({ children }) => {
     // Sync ScrollTrigger with Lenis
     lenis.on('scroll', ScrollTrigger.update);
 
-    // Sync GSAP ticker with Lenis
-    gsap.ticker.add((time) => {
+    const onTick = (time) => {
       lenis.raf(time * 1000);
-    });
+    };
 
+    // Sync GSAP ticker with Lenis
+    gsap.ticker.add(onTick);
     gsap.ticker.lagSmoothing(0);
 
     return () => {
-      gsap.ticker.remove(lenis.raf);
+      gsap.ticker.remove(onTick);
       lenis.destroy();
+      if (window.lenis === lenis) {
+        delete window.lenis;
+      }
     };
   }, []);
 

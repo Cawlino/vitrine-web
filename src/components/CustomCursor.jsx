@@ -1,62 +1,58 @@
 import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
+import { useNavigation } from '../context/NavigationContext.jsx';
 
 export const CustomCursor = () => {
   const cursorRef = useRef(null);
+  const { currentPath } = useNavigation();
 
   useEffect(() => {
-    // Only run on devices that support hover (no touch)
-    if (!window.matchMedia("(any-hover: hover)").matches) return;
+    if (typeof window === 'undefined') return undefined;
+    if (!window.matchMedia('(any-hover: hover)').matches) return undefined;
 
     const cursor = cursorRef.current;
-    if (!cursor) return;
-    
-    // Set initial position
-    gsap.set(cursor, { xPercent: -50, yPercent: -50 });
+    if (!cursor) return undefined;
+
+    gsap.set(cursor, { xPercent: -50, yPercent: -50, scale: 1 });
+
+    const xTo = gsap.quickTo(cursor, 'x', { duration: 0.25, ease: 'power2.out' });
+    const yTo = gsap.quickTo(cursor, 'y', { duration: 0.25, ease: 'power2.out' });
 
     const onMouseMove = (e) => {
-      // Use GSAP quickTo for performance
-      gsap.to(cursor, {
-        x: e.clientX,
-        y: e.clientY,
-        duration: 0.3,
-        ease: "power2.out"
-      });
+      xTo(e.clientX);
+      yTo(e.clientY);
     };
 
-    // Hover effect for links and buttons
-    const onMouseEnter = () => {
-      gsap.to(cursor, { scale: 2, duration: 0.3 });
+    const isInteractive = (target) => Boolean(target?.closest?.('a, button, [data-cursor="hover"]'));
+
+    const onPointerOver = (e) => {
+      if (isInteractive(e.target)) {
+        gsap.to(cursor, { scale: 2, duration: 0.25, ease: 'power2.out' });
+      }
     };
-    const onMouseLeave = () => {
-      gsap.to(cursor, { scale: 1, duration: 0.3 });
+
+    const onPointerOut = (e) => {
+      if (isInteractive(e.target) && !isInteractive(e.relatedTarget)) {
+        gsap.to(cursor, { scale: 1, duration: 0.25, ease: 'power2.out' });
+      }
     };
 
     window.addEventListener('mousemove', onMouseMove);
-    
-    // Delegate events for hover elements
-    const attachHoverEvents = () => {
-      document.querySelectorAll('a, button, [data-cursor="hover"]').forEach(el => {
-        el.addEventListener('mouseenter', onMouseEnter);
-        el.addEventListener('mouseleave', onMouseLeave);
-      });
-    };
-
-    attachHoverEvents();
-
-    // Re-attach if DOM changes (simplified for prototype)
-    const observer = new MutationObserver(attachHoverEvents);
-    observer.observe(document.body, { childList: true, subtree: true });
+    document.addEventListener('pointerover', onPointerOver);
+    document.addEventListener('pointerout', onPointerOut);
 
     return () => {
       window.removeEventListener('mousemove', onMouseMove);
-      document.querySelectorAll('a, button, [data-cursor="hover"]').forEach(el => {
-        el.removeEventListener('mouseenter', onMouseEnter);
-        el.removeEventListener('mouseleave', onMouseLeave);
-      });
-      observer.disconnect();
+      document.removeEventListener('pointerover', onPointerOver);
+      document.removeEventListener('pointerout', onPointerOut);
     };
   }, []);
+
+  useEffect(() => {
+    const cursor = cursorRef.current;
+    if (!cursor || typeof window === 'undefined') return;
+    gsap.to(cursor, { scale: 1, duration: 0.2, ease: 'power2.out' });
+  }, [currentPath]);
 
   return <div ref={cursorRef} className="custom-cursor hidden md:block"></div>;
 };

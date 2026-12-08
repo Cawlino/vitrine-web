@@ -1,7 +1,9 @@
 import React from 'react';
 import { getSwitchLocalePath } from '../seo/routesManifest.js';
+import { useNavigation } from '../context/NavigationContext.jsx';
 
-export const Footer = ({ onNavigate, locale = 'pt', currentPath = '/' }) => {
+export const Footer = ({ locale = 'pt', currentPath = '/' }) => {
+  const { scrollToHash } = useNavigation();
   const isEn = locale === 'en';
   const switchPath = getSwitchLocalePath(currentPath);
 
@@ -123,15 +125,13 @@ export const Footer = ({ onNavigate, locale = 'pt', currentPath = '/' }) => {
             </div>
 
             <div className="flex md:justify-end">
-              {onNavigate && !isEn ? (
-                <button className="hover:opacity-50 transition-opacity uppercase cursor-pointer" data-cursor="hover" onClick={() => onNavigate('home', '#sobre-nos')}>
-                  Sobre Nós
-                </button>
-              ) : (
-                <a href={isEn ? '/en#why-brazil' : '/#sobre-nos'} className="hover:opacity-50 transition-opacity uppercase" data-cursor="hover">
-                  {isEn ? 'Why Brazil' : 'Sobre Nós'}
-                </a>
-              )}
+              <a
+                href={isEn ? '/en#why-brazil' : '/#sobre-nos'}
+                className="hover:opacity-50 transition-opacity uppercase"
+                data-cursor="hover"
+              >
+                {isEn ? 'Why Brazil' : 'Sobre Nós'}
+              </a>
             </div>
 
             <div className="flex md:justify-end">
@@ -150,6 +150,8 @@ export const Footer = ({ onNavigate, locale = 'pt', currentPath = '/' }) => {
                 window.lenis.scrollTo(0, { duration: 1.5 });
               } else if (typeof window !== 'undefined') {
                 window.scrollTo({ top: 0, behavior: 'smooth' });
+              } else {
+                scrollToHash('#top');
               }
             }}
           >
