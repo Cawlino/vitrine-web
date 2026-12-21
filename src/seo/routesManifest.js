@@ -528,9 +528,9 @@ const staticRoutes = [
     priority: '0.85',
     changefreq: 'weekly',
     ogImage: '/logo-vitrine-web.png',
-    title: 'Nearshore Software, ERP & AI Engineering Insights | Vitrine Web',
+    title: 'Software Engineering, ERP & AI Insights | Vitrine Web',
     description:
-      'Technical guides and transparent USD pricing benchmarks on custom software development, hiring nearshore engineers in Brazil, and custom ERP ROI.',
+      'Practical engineering articles, USD project cost benchmarks, ERP architecture comparisons, and applied AI guides written by the founding engineers at Vitrine Web.',
     buildSchema: (url) => ({
       '@context': 'https://schema.org',
       '@graph': [
@@ -668,7 +668,7 @@ const blogRoutes = blogPosts.map((post) => {
           headline: post.title,
           description: post.seoDescription,
           datePublished: post.publishedAt,
-          dateModified: post.publishedAt,
+          dateModified: post.updatedAt || post.publishedAt,
           inLanguage: isEn ? 'en' : 'pt-BR',
           author: [
             { '@type': 'Person', name: 'Daniel Barrionuevo', url: 'https://www.linkedin.com/in/danielbarrionuevo/' },

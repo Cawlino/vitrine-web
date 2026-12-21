@@ -1,5 +1,6 @@
 import React, { useEffect, useRef } from 'react';
 import gsap from 'gsap';
+import { ArrowDown, MessageCircle } from 'lucide-react';
 import { shouldAnimatePageIntro } from '../entries/mountPage.jsx';
 
 export const Hero = () => {
@@ -53,32 +54,59 @@ export const Hero = () => {
         >
           Na Vitrine Web, criamos páginas para divulgar serviços e receber contatos, sistemas para processos específicos e soluções de gestão para centralizar a operação.
         </p>
-        <div ref={buttonsRef} className="mt-8 sm:mt-10 md:mt-12 flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
-          <a 
-            href="https://wa.me/554488680905?text=Olá,%20tenho%20interesse%20em%20iniciar%20um%20projeto%20com%20a%20Vitrine%20Web!" 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            aria-label="Iniciar projeto via WhatsApp com a Vitrine Web"
-            className="px-8 py-3.5 sm:py-4 bg-[#1E293B] text-white font-semibold rounded-full hover:bg-black hover:scale-105 transition-all text-center shadow-xl text-sm sm:text-base"
-          >
-            Iniciar projeto
-          </a>
-          <a 
-            href="#projetos" 
-            aria-label="Ver projetos desenvolvidos pela Vitrine Web"
-            onClick={(e) => {
-              e.preventDefault();
-              if (window.lenis) {
-                window.lenis.scrollTo('#projetos', { duration: 1.2 });
-              } else {
-                const el = document.getElementById('projetos');
-                if (el) el.scrollIntoView({ behavior: 'smooth' });
-              }
-            }}
-            className="px-8 py-3.5 sm:py-4 border border-slate-400/80 text-slate-900 hover:border-slate-900 font-semibold rounded-full hover:scale-105 transition-all text-center cursor-pointer text-sm sm:text-base bg-white/40 backdrop-blur-xs"
-          >
-            Ver trabalhos
-          </a>
+        <div ref={buttonsRef} className="mt-8 sm:mt-10 md:mt-12 space-y-5">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-4 w-full sm:w-auto">
+            <a 
+              href="https://wa.me/554488680905?text=Olá,%20tenho%20interesse%20em%20iniciar%20um%20projeto%20com%20a%20Vitrine%20Web!" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              aria-label="Falar no WhatsApp com a Vitrine Web"
+              className="inline-flex items-center justify-center gap-2.5 px-8 py-3.5 sm:py-4 bg-[#1E293B] text-white font-semibold rounded-full hover:bg-black hover:scale-105 transition-all text-center shadow-xl text-sm sm:text-base"
+            >
+              <MessageCircle size={18} className="shrink-0" />
+              <span>Falar no WhatsApp</span>
+            </a>
+            <a 
+              href="#projetos" 
+              aria-label="Ver projetos desenvolvidos pela Vitrine Web"
+              onClick={(e) => {
+                e.preventDefault();
+                if (window.lenis) {
+                  window.lenis.scrollTo('#projetos', { duration: 1.2 });
+                } else {
+                  const el = document.getElementById('projetos');
+                  if (el) el.scrollIntoView({ behavior: 'smooth' });
+                }
+              }}
+              className="px-8 py-3.5 sm:py-4 border border-slate-400/80 text-slate-900 hover:border-slate-900 font-semibold rounded-full hover:scale-105 transition-all text-center cursor-pointer text-sm sm:text-base bg-white/40 backdrop-blur-xs"
+            >
+              Ver trabalhos
+            </a>
+            <a
+              href="#briefing"
+              onClick={(e) => {
+                e.preventDefault();
+                if (window.lenis) {
+                  window.lenis.scrollTo('#briefing', { duration: 1.2 });
+                } else {
+                  const el = document.getElementById('briefing');
+                  if (el) el.scrollIntoView({ behavior: 'smooth' });
+                }
+              }}
+              className="inline-flex items-center justify-center sm:justify-start gap-1.5 text-sm font-semibold text-slate-700 hover:text-slate-950 underline decoration-slate-400/80 underline-offset-4 transition-colors cursor-pointer sm:ml-2"
+            >
+              <span>Pedir orçamento por escrito</span>
+              <ArrowDown size={15} className="shrink-0" />
+            </a>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 text-xs sm:text-[13px] font-medium text-slate-600">
+            <span className="whitespace-nowrap">Resposta em até 2h úteis</span>
+            <span className="text-slate-300" aria-hidden="true">•</span>
+            <span className="whitespace-nowrap">99/100 PageSpeed Mobile</span>
+            <span className="hidden sm:inline text-slate-300" aria-hidden="true">•</span>
+            <span className="whitespace-nowrap">Código 100% seu</span>
+          </div>
         </div>
       </div>
       

@@ -148,6 +148,15 @@ export const EnHomePage = () => {
                 <li className="flex items-start gap-3"><CheckCircle2 size={18} className="text-emerald-600 shrink-0 mt-0.5" /><span><strong>Zero Junior Bait-and-Switch:</strong> The senior architects on your discovery call write and review your code.</span></li>
                 <li className="flex items-start gap-3"><ShieldCheck size={18} className="text-emerald-600 shrink-0 mt-0.5" /><span><strong>Transparent Milestones &amp; Full IP:</strong> Weekly production previews, clean Git commits, and 100% client ownership.</span></li>
               </ul>
+              <div className="pt-2">
+                <a
+                  href="/en/insights/why-hire-a-nearshore-software-team-in-brazil"
+                  className="inline-flex items-center gap-2 text-sm font-bold text-[#1E293B] underline decoration-slate-400 underline-offset-4 hover:decoration-slate-900 transition-colors"
+                >
+                  <span>Read our complete Nearshore Software Development in Brazil Guide</span>
+                  <ArrowRight size={15} />
+                </a>
+              </div>
             </div>
             <div className="lg:col-span-5 grid grid-cols-2 gap-4">
               <div className="rounded-2xl overflow-hidden border border-slate-200 bg-slate-100">

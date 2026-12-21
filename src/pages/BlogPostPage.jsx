@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowLeft, ArrowRight, CheckCircle2, Clock, User } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Calendar, CheckCircle2, Clock, MessageCircle, User } from 'lucide-react';
 import { MobileWhatsAppFab } from '../components/satellite/MobileWhatsAppFab';
 import { LeadBriefingSection } from '../components/LeadBriefingSection';
 import { Footer } from '../components/Footer';
@@ -13,6 +13,10 @@ export const BlogPostPage = ({ slug, locale = 'pt' }) => {
 
   const hubPath = isEn ? '/en/insights' : '/blog';
   const relatedPosts = blogPosts.filter((p) => p.locale === locale && p.slug !== slug).slice(0, 3);
+  const bookingUrl = import.meta.env.VITE_BOOKING_URL || '#briefing';
+  const whatsappHref = `https://wa.me/554488680905?text=${encodeURIComponent(
+    `Olá! Vi a tabela de preços no artigo "${post.title}" e quero saber em qual faixa meu projeto entra.`
+  )}`;
 
   return (
     <div className="relative min-h-screen text-[#1E293B] antialiased selection:bg-[#1E293B] selection:text-white">
@@ -93,6 +97,62 @@ export const BlogPostPage = ({ slug, locale = 'pt' }) => {
                   ))}
                 </tbody>
               </table>
+            </div>
+          )}
+
+          {/* Contextual mid-article CTA */}
+          {post.table && (
+            <div className="mt-6 rounded-3xl bg-[#0F172A] text-white p-6 sm:p-8 border border-slate-800 flex flex-col md:flex-row md:items-center justify-between gap-6 shadow-lg">
+              <div className="max-w-xl">
+                <p className="text-[11px] font-bold uppercase tracking-widest text-blue-300">
+                  {isEn ? 'Next Step • Direct Engineering Estimate' : 'Próximo Passo • Diagnóstico Rápido'}
+                </p>
+                <p className="font-['Space_Grotesk'] text-lg sm:text-xl font-bold mt-1.5 leading-snug">
+                  {isEn
+                    ? 'Want a realistic milestone estimate for your roadmap?'
+                    : 'Quer saber exatamente em qual faixa o seu projeto entra? Fale 10 minutos com os engenheiros fundadores.'}
+                </p>
+              </div>
+              <div className="flex flex-col sm:flex-row gap-3 shrink-0">
+                {isEn ? (
+                  <>
+                    <a
+                      href={bookingUrl}
+                      target={bookingUrl.startsWith('http') ? '_blank' : undefined}
+                      rel={bookingUrl.startsWith('http') ? 'noopener noreferrer' : undefined}
+                      data-track="schedule_call"
+                      className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-white text-[#0F172A] font-bold text-xs uppercase tracking-wider hover:bg-slate-100 transition-colors"
+                    >
+                      <Calendar size={15} />
+                      <span>Book a 20-Min Architecture Call</span>
+                    </a>
+                    <a
+                      href="#briefing"
+                      className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-white/30 text-white font-bold text-xs uppercase tracking-wider hover:bg-white/10 transition-colors"
+                    >
+                      <span>Request Proposal</span>
+                    </a>
+                  </>
+                ) : (
+                  <>
+                    <a
+                      href={whatsappHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full bg-emerald-500 text-slate-950 font-bold text-xs uppercase tracking-wider hover:bg-emerald-400 transition-colors"
+                    >
+                      <MessageCircle size={15} />
+                      <span>Orçamento no WhatsApp</span>
+                    </a>
+                    <a
+                      href="#briefing"
+                      className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-full border border-white/30 text-white font-bold text-xs uppercase tracking-wider hover:bg-white/10 transition-colors"
+                    >
+                      <span>Preencher Briefing</span>
+                    </a>
+                  </>
+                )}
+              </div>
             </div>
           )}
 

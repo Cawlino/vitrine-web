@@ -27,7 +27,7 @@ export const BlogHubPage = ({ locale = 'pt' }) => {
 
           <h1 className="font-['Space_Grotesk'] text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-black tracking-tight leading-[1.06] max-w-5xl">
             {isEn
-              ? 'Software Architecture, Nearshore Brazil & Real Budget Guides'
+              ? 'Engineering Insights, Architecture Benchmarks & Budget Guides'
               : 'Guias Práticos de Sites, Sistemas Web, ERPs e IA para Empresas'}
           </h1>
           <p className="mt-5 text-base sm:text-xl text-slate-700 max-w-3xl font-light leading-relaxed">

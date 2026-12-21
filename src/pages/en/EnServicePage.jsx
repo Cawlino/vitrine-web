@@ -166,6 +166,15 @@ export const EnServicePage = ({ serviceKey }) => {
               <span>{data.guideLabel}</span>
               <ArrowRight size={15} />
             </a>
+            {serviceKey === 'en-web' && (
+              <a
+                href="/en/insights/why-hire-a-nearshore-software-team-in-brazil"
+                className="inline-flex items-center gap-2 text-slate-700 hover:text-black underline underline-offset-4"
+              >
+                <span>Why Hire a Nearshore Software Team in Brazil</span>
+                <ArrowRight size={15} />
+              </a>
+            )}
             <a href="/en/case-studies" className="inline-flex items-center gap-2 text-slate-600 hover:text-black underline underline-offset-4">
               <span>Browse All Case Studies</span>
             </a>
