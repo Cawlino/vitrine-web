@@ -1,5 +1,7 @@
 # Protocolo Universal de Agentes (AGENTS.md)
 
+- **Navegação Obsidian:** [[.context/STATUS|STATUS]] · [[.context/MEMORY|MEMORY]] · [[.context/DECISIONS|DECISIONS]] · [[README]]
+
 Este documento rege a atuação de agentes de inteligência artificial neste repositório.
 
 ## Diretrizes Gerais

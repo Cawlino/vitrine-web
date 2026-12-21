@@ -1,23 +1,39 @@
+---
+project: "portfolio-prototype"
+type: status
+status: active
+updated: "2026-12-21"
+tags:
+  - upm
+  - status
+---
+
 # Status do Projeto (STATUS.md)
 
-- **Última atualização:** 2026-12-14T11:57:00-03:00
-- **Produção:** `https://agenciavitrineweb.com.br/` — 36 rotas SSG (20 PT + 16 EN), `hreflang`, `llms.txt`, `/api/lead` (Resend `sa-east-1`), Cal.com, Vercel Analytics + Speed Insights, GA4 (`G-QMFT1BT6WC`, Property `567391074` com filtro de tráfego interno ativo), Relatório Diário Automatizado (`07:45` BRT -> Daniel + Natan, com PageSpeed Mobile ao vivo) e Header Fixo Unificado PT/EN + SPA Fluida sobre SSG.
+- **Última atualização:** 2026-12-21T10:21:00-03:00
+- **Produção:** `https://agenciavitrineweb.com.br/` — commit `ed14b4a` live (`HTTP 200`, 36 rotas SSG PT/EN, `hreflang`, `llms.txt`, `/api/lead`, Cal.com, GA4 `567391074` com filtro interno, Relatório Diário com `Sessões Engajadas`, fix `localeSplit.users` e alerta `QUALIDADE DE TRÁFEGO`).
 
 ## 📍 Ponto Exato de Parada / Onde Estamos
 
-- **Auditoria Semana 1 e pacote completo de otimizações operacionais concluídos em 14/12/2026:**
-  - Natan (`nfigueiredobalbo@gmail.com`) adicionado ao relatório diário (`REPORT_TO_EMAIL` + `mailer.js`).
-  - 5 rotas prioritárias pendentes submetidas via **"Solicitar indexação"** no GSC + `npm run seo:sync` executado (IndexNow HTTP 200).
-  - Filtro de tráfego interno GA4 (`Escritorio Vitrine Web Maringa`, IP `45.71.105.140`) criado e ativado.
-  - `PageSpeed Insights API` ativada no GCP (`resolute-radar-471913-u1`), `PAGESPEED_API_KEY` restrita salva como Production Secret na Vercel, timeout PSI ajustado para `38s` (`collector.js`) e `SERVICE_PATH_HINTS` corrigido (`insights.js`) — validado ao vivo com **Performance Mobile 99/100, SEO 100/100, Acessibilidade 95/100, LCP 1.5s, CLS 0.011**.
-  - Backlinks de rodapé verificados ao vivo (*dofollow*, HTTP 200) em `jrmoveissobmedida.com.br` e `thaissasimitan.com.br`.
+- **Todos os 5 Pilares do Sprint Semanal (`21/12–27/12`) concluídos e verificados:**
+  - **Pilar 1 (SEO Nearshore):** `/en/insights` desotimizado + guia `why-hire-a-nearshore-software-team-in-brazil` expandido (5 seções + 5 FAQs `FAQPage` + `dateModified: 2026-12-21`) + links internos em `/en` e `/en/custom-web-development`.
+  - **Pilar 2 (CRO):** Hero PT (`Falar no WhatsApp`, `#briefing`, micro-prova), `<LeadBriefingSection locale="pt" />` na Home `/` e CTA contextual pós-tabela em `BlogPostPage.jsx` (PT/EN).
+  - **Pilar 3 (Relatório Diário):** `localeSplit.users` deduplicado, `Sessões Engajadas (GA4)` em destaque e alerta `QUALIDADE DE TRÁFEGO` (`botNoise7d`, preservando totais oficiais do GA4).
+  - **Pilar 4 (Indexação):** `npm run seo:sync` (`IndexNow HTTP 200`, Sitemap `0` erros) + **`8/8` URLs solicitadas no GSC** (6 pendentes + 2 re-crawls EN).
+  - **Pilar 5 (LinkedIn & Buffer):** 2 comentários pendentes da Semana 1 publicados (`HTTP 201`) + **3 posts da Semana 2 agendados no Buffer** (`Ter 22/12 08:30`, `Qua 23/12 10:30`, `Seg 28/12 09:00`) + `first_comments_log.json` atualizado + bug de header `Content-Type` corrigido na automação `vitrine-linkedin-first-comment`.
 
 ## ✅ Tarefas Concluídas Recentemente
 
-- **Semana 1 SEO/GEO (04/12–14/12):** 25/36 rotas indexadas (`69,4%`), +208,9% impressões 7d, EUA liderando com 110 impressões pós-deploy (`57,3%`), 12/12 envios de relatório diário com 0% erro.
-- **Upgrade de Telemetria & Indexação (14/12):** 5 solicitações manuais no GSC, `seo:sync`, filtro interno GA4 ativo, `PAGESPEED_API_KEY` + timeout 38s, correção de slugs em `insights.js`, kit off-page Clutch/LinkedIn entregue.
+- **Deploy Sprint Semanal (`ed14b4a`):** `npm run lint` (`0` erros), `npm run build` (`36` SSG), `npm run seo:verify` (`36/36`), dry-run do Relatório Diário (`0` erros API, `8/22` bots detectados), Playwright `1440px`/`390px` validado e HTTP `200` em produção.
+- **GSC & IndexNow (`21/12`):** IndexNow `HTTP 200` + `8/8` solicitações manuais no Search Console.
+- **LinkedIn S1–S3 100% Limpo e Sem Conflitos (`21/12`):** 2 comentários duplicados em `piloto3`/`piloto2` removidos via API (`HTTP 204`, `total: 1` verificado). Fila do Buffer (`Queue 5`, `America/Sao_Paulo`) redistribuída sem colisões: **Ter `22/12 08:30`** Carrossel IA PT (Daniel), **Qua `23/12 10:30`** Infográfico ERP TCO EN (Vitrine Web), **Seg `28/12 09:00`** Checklist LP 2027 PT (Vitrine Web), **Ter `29/12 08:30`** Case SSG/99 PSI PT (Daniel) e **Qua `30/12 10:30`** Q1 2027 Nearshore EN (Vitrine Web). `first_comments_log.json` sincronizado (8 itens).
 
 ## 🎯 Próxima Ação Imediata
 
-1. **Esta semana (Off-page):** enviar convite de review no **Clutch.co** (`clutch.co/profile/vitrine-web`) para 2–3 clientes e publicar os posts no **LinkedIn** (EN + PT) linkando o guia nearshore e o guia de preço de landing page.
-2. **15/01/2027 (30–45 dias pós-deploy):** revisão completa de CTR/títulos das páginas no Top 20 e avaliação de expansão de conteúdo no cluster `nearshore Brazil`.
+1. **Off-page:** enviar convite de review no **Clutch.co** (`clutch.co/profile/vitrine-web`) para 2–3 clientes.
+2. **Acompanhar Semanas 2–3 LinkedIn (`22/12`–`30/12`):** automação `vitrine-linkedin-first-comment` (`33 8-18 * * 1-5`) comentará 100% via API oficial do LinkedIn após cada publicação.
+2. **Acompanhar Semana 2 LinkedIn (`22/12`, `23/12`, `28/12`):** automação `vitrine-linkedin-first-comment` (`33 8-18 * * 1-5`) publicará os 1ºs comentários automaticamente após cada post.
+3. **28/12/2026 & 15/01/2027:** conferir reversão da canibalização `/en/insights` → artigo `nearshore`, avanço `30/36 → 36/36` indexadas e primeiras conversões via novos CTAs.
+
+---
+- **Navegação:** [[MEMORY]] · [[DECISIONS]] · [[AGENTS]] · [[README]]

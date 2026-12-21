@@ -1,4 +1,16 @@
+---
+project: "portfolio-prototype"
+type: decisions
+status: active
+updated: "2026-12-21"
+tags:
+  - upm
+  - decisions
+---
+
 # Registro de Decisões Arquiteturais (ADRs)
+
+- **Navegação:** [[STATUS]] · [[MEMORY]] · [[AGENTS]]
 
 ## ADR-001: Padronização de Favicons Quadrados 1:1 e Ícones PWA
 - **Status:** Aceito
@@ -48,3 +60,10 @@
 - **Contexto:** Anteriormente (ADR-004), cada clique entre rotas disparava um full page reload (MPA) com `<script blocking="render">` e `@view-transition`, causando mini loading e travamento na passagem entre páginas. Além disso, a Home PT (`/`) usava `Header.jsx`, enquanto as demais 35 rotas PT/EN usavam `SatelliteHeader.jsx` (com 7 abas em PT e 6 em EN).
 - **Decisão:** Adotar um `AppShell` persistente (`src/components/AppShell.jsx`) coordenado por `NavigationContext` (`src/context/NavigationContext.jsx`) e metadados em `src/seo/navConfig.js` sobre o build SSG existente: (1) manter `Header`, `Background2D`, `CustomCursor` e `SmoothScrollProvider` sempre montados; (2) interceptar links internos e `popstate` via History API com deslize direcional GSAP (`forward`/`backward`/`locale`) e `clearProps: 'transform,opacity,willChange'` antes do `ScrollTrigger.refresh(true)` para preservar pins horizontais; (3) unificar o header em `SiteHeader.jsx` com 7 abas espelhadas PT ↔ EN (adicionando `Landing Pages` no EN), linha indicadora deslizante GSAP, breakpoint desktop a partir de `lg` (`1024px`) e menu mobile radial GSAP; (4) sincronizar `document.title`, `meta[name="description"]`, `canonical`, `html[lang]` e `page_view` no GA4 a cada troca de rota; (5) remover `blocking="render"` e `@view-transition` CSS.
 - **Consequências:** Navegação instantânea sem reload HTML entre as 36 rotas, header fixo idêntico em PT e EN, preservação integral do HTML pré-renderizado (SSG) para Googlebot/LLMs e aprovação completa no `npm run seo:verify`.
+
+
+## ADR-009: Anti-Canibalização `/en/insights`, CRO Equilibrado na Home/Blog e Qualidade de Tráfego no Relatório Diário
+- **Status:** Aceito e em Produção (`ed14b4a`)
+- **Contexto:** Na Semana 2 (`14/12–20/12`), identificamos três gargalos diretos: (1) o hub `/en/insights` canibalizou `/en/insights/why-hire-a-nearshore-software-team-in-brazil` nos EUA (`65` imp em `#80,8`), reduzindo impressões no cluster `nearshore`; (2) `0` conversões na semana, com a Home PT (`/`) sem formulário de briefing e artigos do Blog sem CTA intermediário após a tabela de preços; e (3) ruído de ~8 sessões `(direct)` com `0s` vindas de data centers EUA + dupla contagem de usuários por idioma (`localeSplit.users`) no Relatório Diário.
+- **Decisão:** (1) Remover `"Nearshore"` do `<title>`, `description` e `<h1>` de `/en/insights`, adicionar suporte a `dateModified: post.updatedAt || post.publishedAt` no Schema `TechArticle`, expandir o guia dedicado para 5 seções e 5 FAQs estruturadas (`FAQPage`) e reforçar âncoras internas a partir de `/en` e `/en/custom-web-development` mantendo 36 rotas SSG; (2) Atualizar o CTA do Hero PT (`Falar no WhatsApp` + micro-prova técnica + atalho `#briefing`), incluir `<LeadBriefingSection locale="pt" />` antes do Footer na Home PT e inserir card CTA contextual imediatamente após `post.table` em `BlogPostPage.jsx` (PT e EN); (3) Corrigir `localeSplit.users` no coletor GA4 com consultas deduplicadas por filtro `pagePath`, destacar `Sessões Engajadas` no KPI/tabela semanal e adicionar alerta heurístico `QUALIDADE DE TRÁFEGO` (`botNoise7d`) preservando 100% os totais oficiais do GA4.
+- **Consequências:** Separação clara de intenção entre hub e artigo Nearshore (revertendo canibalização), captura de leads tanto via WhatsApp quanto briefing escrito na Home e meio de funil do Blog, e leitura confiável de engajamento humano real no relatório diário.

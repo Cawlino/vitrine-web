@@ -1,3 +1,13 @@
+---
+project: "portfolio-prototype"
+type: memory
+status: active
+updated: "2026-12-21"
+tags:
+  - upm
+  - memory
+---
+
 # Memória Arquitetural e Visão do Projeto
 
 ## Sobre o Projeto
@@ -15,3 +25,18 @@
   - `/criacao-de-landing-page`
   - `/desenvolvimento-de-sistemas-web`
   - `/sistema-erp-sob-medida`
+
+---
+
+## 🗺️ Mapa de Documentação
+- [[STATUS]] — Estado operacional atual e próxima ação.
+- [[DECISIONS]] — Histórico append-only de decisões (ADRs).
+- [[AGENTS]] — Contrato universal para agentes de IA.
+- [[README]] — Apresentação e uso do repositório.
+
+### Documentos do Repositório
+- [[linkedin-assets/SEMANA1_PRONTO_PARA_AGENDAR]]
+- [[linkedin-assets/SEMANA2_PRONTO_PARA_AGENDAR]]
+
+---
+- **Navegação:** [[STATUS]] · [[DECISIONS]] · [[AGENTS]] · [[README]]
